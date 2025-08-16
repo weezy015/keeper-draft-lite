@@ -1,0 +1,8444 @@
+[
+  {
+    "Player":"Ja'Marr Chase",
+    "POS":"WR",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":1.0,
+    "Rank":1,
+    "KEPT":true
+  },
+  {
+    "Player":"Bijan Robinson",
+    "POS":"RB",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":2.0,
+    "Rank":2,
+    "KEPT":true
+  },
+  {
+    "Player":"Saquon Barkley",
+    "POS":"RB",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":3.0,
+    "Rank":3,
+    "KEPT":true
+  },
+  {
+    "Player":"Justin Jefferson",
+    "POS":"WR",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":4.0,
+    "Rank":4,
+    "KEPT":false
+  },
+  {
+    "Player":"Jahmyr Gibbs",
+    "POS":"RB",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":5.0,
+    "Rank":5,
+    "KEPT":true
+  },
+  {
+    "Player":"CeeDee Lamb",
+    "POS":"WR",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":6.0,
+    "Rank":6,
+    "KEPT":true
+  },
+  {
+    "Player":"Puka Nacua",
+    "POS":"WR",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":8.0,
+    "Rank":7,
+    "KEPT":true
+  },
+  {
+    "Player":"Christian McCaffrey",
+    "POS":"RB",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":7.0,
+    "Rank":8,
+    "KEPT":true
+  },
+  {
+    "Player":"Amon-Ra St. Brown",
+    "POS":"WR",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":9.0,
+    "Rank":9,
+    "KEPT":false
+  },
+  {
+    "Player":"Malik Nabers",
+    "POS":"WR",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":10.0,
+    "Rank":10,
+    "KEPT":false
+  },
+  {
+    "Player":"Ashton Jeanty",
+    "POS":"RB",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":11.0,
+    "Rank":11,
+    "KEPT":false
+  },
+  {
+    "Player":"Derrick Henry",
+    "POS":"RB",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":13.0,
+    "Rank":12,
+    "KEPT":true
+  },
+  {
+    "Player":"De'Von Achane",
+    "POS":"RB",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":12.0,
+    "Rank":13,
+    "KEPT":false
+  },
+  {
+    "Player":"Nico Collins",
+    "POS":"WR",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":14.0,
+    "Rank":14,
+    "KEPT":false
+  },
+  {
+    "Player":"Brian Thomas Jr.",
+    "POS":"WR",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":15.0,
+    "Rank":15,
+    "KEPT":false
+  },
+  {
+    "Player":"Josh Jacobs",
+    "POS":"RB",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":18.0,
+    "Rank":16,
+    "KEPT":false
+  },
+  {
+    "Player":"A.J. Brown",
+    "POS":"WR",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":16.0,
+    "Rank":17,
+    "KEPT":false
+  },
+  {
+    "Player":"Brock Bowers",
+    "POS":"TE",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":19.0,
+    "Rank":18,
+    "KEPT":false
+  },
+  {
+    "Player":"Drake London",
+    "POS":"WR",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":22.0,
+    "Rank":19,
+    "KEPT":false
+  },
+  {
+    "Player":"Jonathan Taylor",
+    "POS":"RB",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":17.0,
+    "Rank":20,
+    "KEPT":false
+  },
+  {
+    "Player":"Lamar Jackson",
+    "POS":"QB",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":21.0,
+    "Rank":21,
+    "KEPT":false
+  },
+  {
+    "Player":"Josh Allen",
+    "POS":"QB",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":20.0,
+    "Rank":22,
+    "KEPT":true
+  },
+  {
+    "Player":"Bucky Irving",
+    "POS":"RB",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":23.0,
+    "Rank":23,
+    "KEPT":false
+  },
+  {
+    "Player":"Kyren Williams",
+    "POS":"RB",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":28.0,
+    "Rank":24,
+    "KEPT":false
+  },
+  {
+    "Player":"Ladd McConkey",
+    "POS":"WR",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":31.0,
+    "Rank":25,
+    "KEPT":false
+  },
+  {
+    "Player":"Chase Brown",
+    "POS":"RB",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":30.0,
+    "Rank":26,
+    "KEPT":false
+  },
+  {
+    "Player":"Trey McBride",
+    "POS":"TE",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":24.0,
+    "Rank":27,
+    "KEPT":false
+  },
+  {
+    "Player":"Tee Higgins",
+    "POS":"WR",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":26.0,
+    "Rank":28,
+    "KEPT":false
+  },
+  {
+    "Player":"Jayden Daniels",
+    "POS":"QB",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":25.0,
+    "Rank":29,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyreek Hill",
+    "POS":"WR",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":29.0,
+    "Rank":30,
+    "KEPT":false
+  },
+  {
+    "Player":"James Cook",
+    "POS":"RB",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":33.0,
+    "Rank":31,
+    "KEPT":false
+  },
+  {
+    "Player":"Jaxon Smith-Njigba",
+    "POS":"WR",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":36.0,
+    "Rank":32,
+    "KEPT":false
+  },
+  {
+    "Player":"Breece Hall",
+    "POS":"RB",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":48.0,
+    "Rank":33,
+    "KEPT":false
+  },
+  {
+    "Player":"Joe Burrow",
+    "POS":"QB",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":32.0,
+    "Rank":34,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalen Hurts",
+    "POS":"QB",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":27.0,
+    "Rank":35,
+    "KEPT":false
+  },
+  {
+    "Player":"Garrett Wilson",
+    "POS":"WR",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":39.0,
+    "Rank":36,
+    "KEPT":false
+  },
+  {
+    "Player":"Alvin Kamara",
+    "POS":"RB",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":38.0,
+    "Rank":37,
+    "KEPT":false
+  },
+  {
+    "Player":"George Kittle",
+    "POS":"TE",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":35.0,
+    "Rank":38,
+    "KEPT":true
+  },
+  {
+    "Player":"Davante Adams",
+    "POS":"WR",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":34.0,
+    "Rank":39,
+    "KEPT":false
+  },
+  {
+    "Player":"Mike Evans",
+    "POS":"WR",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":40.0,
+    "Rank":40,
+    "KEPT":false
+  },
+  {
+    "Player":"Marvin Harrison Jr.",
+    "POS":"WR",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":46.0,
+    "Rank":41,
+    "KEPT":false
+  },
+  {
+    "Player":"Kenneth Walker III",
+    "POS":"RB",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":37.0,
+    "Rank":42,
+    "KEPT":false
+  },
+  {
+    "Player":"Omarion Hampton",
+    "POS":"RB",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":41.0,
+    "Rank":43,
+    "KEPT":false
+  },
+  {
+    "Player":"Terry McLaurin",
+    "POS":"WR",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":42.0,
+    "Rank":44,
+    "KEPT":false
+  },
+  {
+    "Player":"Chuba Hubbard",
+    "POS":"RB",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":45.0,
+    "Rank":45,
+    "KEPT":false
+  },
+  {
+    "Player":"DJ Moore",
+    "POS":"WR",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":52.0,
+    "Rank":46,
+    "KEPT":false
+  },
+  {
+    "Player":"James Conner",
+    "POS":"RB",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":49.0,
+    "Rank":47,
+    "KEPT":false
+  },
+  {
+    "Player":"DK Metcalf",
+    "POS":"WR",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":44.0,
+    "Rank":48,
+    "KEPT":false
+  },
+  {
+    "Player":"Courtland Sutton",
+    "POS":"WR",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":58.0,
+    "Rank":49,
+    "KEPT":false
+  },
+  {
+    "Player":"Sam LaPorta",
+    "POS":"TE",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":43.0,
+    "Rank":50,
+    "KEPT":false
+  },
+  {
+    "Player":"Patrick Mahomes II",
+    "POS":"QB",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":47.0,
+    "Rank":51,
+    "KEPT":false
+  },
+  {
+    "Player":"DeVonta Smith",
+    "POS":"WR",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":60.0,
+    "Rank":52,
+    "KEPT":false
+  },
+  {
+    "Player":"Rashee Rice",
+    "POS":"WR",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":57.0,
+    "Rank":53,
+    "KEPT":false
+  },
+  {
+    "Player":"Xavier Worthy",
+    "POS":"WR",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":50.0,
+    "Rank":54,
+    "KEPT":false
+  },
+  {
+    "Player":"TreVeyon Henderson",
+    "POS":"RB",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":63.0,
+    "Rank":55,
+    "KEPT":false
+  },
+  {
+    "Player":"David Montgomery",
+    "POS":"RB",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":61.0,
+    "Rank":56,
+    "KEPT":false
+  },
+  {
+    "Player":"D'Andre Swift",
+    "POS":"RB",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":56.0,
+    "Rank":57,
+    "KEPT":false
+  },
+  {
+    "Player":"Zay Flowers",
+    "POS":"WR",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":53.0,
+    "Rank":58,
+    "KEPT":false
+  },
+  {
+    "Player":"Jameson Williams",
+    "POS":"WR",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":67.0,
+    "Rank":59,
+    "KEPT":false
+  },
+  {
+    "Player":"Tetairoa McMillan",
+    "POS":"WR",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":73.0,
+    "Rank":60,
+    "KEPT":false
+  },
+  {
+    "Player":"T.J. Hockenson",
+    "POS":"TE",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":54.0,
+    "Rank":61,
+    "KEPT":false
+  },
+  {
+    "Player":"Travis Kelce",
+    "POS":"TE",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":55.0,
+    "Rank":62,
+    "KEPT":false
+  },
+  {
+    "Player":"Baker Mayfield",
+    "POS":"QB",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":51.0,
+    "Rank":63,
+    "KEPT":false
+  },
+  {
+    "Player":"Aaron Jones Sr.",
+    "POS":"RB",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":72.0,
+    "Rank":64,
+    "KEPT":false
+  },
+  {
+    "Player":"Travis Hunter",
+    "POS":"WR",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":64.0,
+    "Rank":65,
+    "KEPT":false
+  },
+  {
+    "Player":"RJ Harvey",
+    "POS":"RB",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":78.0,
+    "Rank":66,
+    "KEPT":false
+  },
+  {
+    "Player":"Calvin Ridley",
+    "POS":"WR",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":62.0,
+    "Rank":67,
+    "KEPT":false
+  },
+  {
+    "Player":"Joe Mixon",
+    "POS":"RB",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":59.0,
+    "Rank":68,
+    "KEPT":false
+  },
+  {
+    "Player":"George Pickens",
+    "POS":"WR",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":65.0,
+    "Rank":69,
+    "KEPT":false
+  },
+  {
+    "Player":"Isiah Pacheco",
+    "POS":"RB",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":74.0,
+    "Rank":70,
+    "KEPT":false
+  },
+  {
+    "Player":"Tony Pollard",
+    "POS":"RB",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":79.0,
+    "Rank":71,
+    "KEPT":false
+  },
+  {
+    "Player":"Bo Nix",
+    "POS":"QB",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":66.0,
+    "Rank":72,
+    "KEPT":false
+  },
+  {
+    "Player":"Jaylen Waddle",
+    "POS":"WR",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":71.0,
+    "Rank":73,
+    "KEPT":false
+  },
+  {
+    "Player":"Kaleb Johnson",
+    "POS":"RB",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":83.0,
+    "Rank":74,
+    "KEPT":false
+  },
+  {
+    "Player":"Mark Andrews",
+    "POS":"TE",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":69.0,
+    "Rank":75,
+    "KEPT":false
+  },
+  {
+    "Player":"Jerry Jeudy",
+    "POS":"WR",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":68.0,
+    "Rank":76,
+    "KEPT":false
+  },
+  {
+    "Player":"Chris Olave",
+    "POS":"WR",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":90.0,
+    "Rank":77,
+    "KEPT":false
+  },
+  {
+    "Player":"Rome Odunze",
+    "POS":"WR",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":75.0,
+    "Rank":78,
+    "KEPT":false
+  },
+  {
+    "Player":"Brian Robinson Jr.",
+    "POS":"RB",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":92.0,
+    "Rank":79,
+    "KEPT":false
+  },
+  {
+    "Player":"Deebo Samuel Sr.",
+    "POS":"WR",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":95.0,
+    "Rank":80,
+    "KEPT":false
+  },
+  {
+    "Player":"Kyler Murray",
+    "POS":"QB",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":76.0,
+    "Rank":81,
+    "KEPT":false
+  },
+  {
+    "Player":"Evan Engram",
+    "POS":"TE",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":77.0,
+    "Rank":82,
+    "KEPT":false
+  },
+  {
+    "Player":"Jordan Addison",
+    "POS":"WR",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":97.0,
+    "Rank":83,
+    "KEPT":false
+  },
+  {
+    "Player":"Stefon Diggs",
+    "POS":"WR",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":86.0,
+    "Rank":84,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyrone Tracy Jr.",
+    "POS":"RB",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":91.0,
+    "Rank":85,
+    "KEPT":false
+  },
+  {
+    "Player":"Cooper Kupp",
+    "POS":"WR",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":80.0,
+    "Rank":86,
+    "KEPT":false
+  },
+  {
+    "Player":"Chris Godwin",
+    "POS":"WR",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":89.0,
+    "Rank":87,
+    "KEPT":false
+  },
+  {
+    "Player":"Jakobi Meyers",
+    "POS":"WR",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":85.0,
+    "Rank":88,
+    "KEPT":false
+  },
+  {
+    "Player":"David Njoku",
+    "POS":"TE",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":70.0,
+    "Rank":89,
+    "KEPT":false
+  },
+  {
+    "Player":"Jaylen Warren",
+    "POS":"RB",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":99.0,
+    "Rank":90,
+    "KEPT":false
+  },
+  {
+    "Player":"Jauan Jennings",
+    "POS":"WR",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":111.0,
+    "Rank":91,
+    "KEPT":false
+  },
+  {
+    "Player":"Cam Skattebo",
+    "POS":"RB",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":105.0,
+    "Rank":92,
+    "KEPT":false
+  },
+  {
+    "Player":"Matthew Golden",
+    "POS":"WR",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":88.0,
+    "Rank":93,
+    "KEPT":false
+  },
+  {
+    "Player":"Khalil Shakir",
+    "POS":"WR",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":106.0,
+    "Rank":94,
+    "KEPT":false
+  },
+  {
+    "Player":"Travis Etienne Jr.",
+    "POS":"RB",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":121.0,
+    "Rank":95,
+    "KEPT":false
+  },
+  {
+    "Player":"Brock Purdy",
+    "POS":"QB",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":81.0,
+    "Rank":96,
+    "KEPT":false
+  },
+  {
+    "Player":"Ricky Pearsall",
+    "POS":"WR",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":108.0,
+    "Rank":97,
+    "KEPT":false
+  },
+  {
+    "Player":"Jared Goff",
+    "POS":"QB",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":120.0,
+    "Rank":98,
+    "KEPT":false
+  },
+  {
+    "Player":"Dak Prescott",
+    "POS":"QB",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":102.0,
+    "Rank":99,
+    "KEPT":false
+  },
+  {
+    "Player":"Javonte Williams",
+    "POS":"RB",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":103.0,
+    "Rank":100,
+    "KEPT":false
+  },
+  {
+    "Player":"Justin Fields",
+    "POS":"QB",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":113.0,
+    "Rank":101,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Warren",
+    "POS":"TE",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":123.0,
+    "Rank":102,
+    "KEPT":false
+  },
+  {
+    "Player":"J.K. Dobbins",
+    "POS":"RB",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":101.0,
+    "Rank":103,
+    "KEPT":false
+  },
+  {
+    "Player":"Brandon Aubrey",
+    "POS":"K",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":96.0,
+    "Rank":104,
+    "KEPT":false
+  },
+  {
+    "Player":"Rhamondre Stevenson",
+    "POS":"RB",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":110.0,
+    "Rank":105,
+    "KEPT":false
+  },
+  {
+    "Player":"Denver Broncos",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":12.0,
+    "ADP":87.0,
+    "Rank":106,
+    "KEPT":false
+  },
+  {
+    "Player":"Emeka Egbuka",
+    "POS":"WR",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":119.0,
+    "Rank":107,
+    "KEPT":false
+  },
+  {
+    "Player":"Justin Herbert",
+    "POS":"QB",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":94.0,
+    "Rank":108,
+    "KEPT":false
+  },
+  {
+    "Player":"Quinshon Judkins",
+    "POS":"RB",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":141.0,
+    "Rank":109,
+    "KEPT":false
+  },
+  {
+    "Player":"Tucker Kraft",
+    "POS":"TE",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":98.0,
+    "Rank":110,
+    "KEPT":false
+  },
+  {
+    "Player":"Jordan Mason",
+    "POS":"RB",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":139.0,
+    "Rank":111,
+    "KEPT":false
+  },
+  {
+    "Player":"Jayden Reed",
+    "POS":"WR",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":124.0,
+    "Rank":112,
+    "KEPT":false
+  },
+  {
+    "Player":"Colston Loveland",
+    "POS":"TE",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":117.0,
+    "Rank":113,
+    "KEPT":false
+  },
+  {
+    "Player":"Josh Downs",
+    "POS":"WR",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":130.0,
+    "Rank":114,
+    "KEPT":false
+  },
+  {
+    "Player":"Caleb Williams",
+    "POS":"QB",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":114.0,
+    "Rank":115,
+    "KEPT":false
+  },
+  {
+    "Player":"Zach Charbonnet",
+    "POS":"RB",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":152.0,
+    "Rank":116,
+    "KEPT":false
+  },
+  {
+    "Player":"Philadelphia Eagles",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":9.0,
+    "ADP":118.0,
+    "Rank":117,
+    "KEPT":false
+  },
+  {
+    "Player":"Michael Pittman Jr.",
+    "POS":"WR",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":116.0,
+    "Rank":118,
+    "KEPT":false
+  },
+  {
+    "Player":"Keon Coleman",
+    "POS":"WR",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":112.0,
+    "Rank":119,
+    "KEPT":false
+  },
+  {
+    "Player":"Najee Harris",
+    "POS":"RB",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":161.0,
+    "Rank":120,
+    "KEPT":false
+  },
+  {
+    "Player":"Brandon Aiyuk",
+    "POS":"WR",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":159.0,
+    "Rank":121,
+    "KEPT":false
+  },
+  {
+    "Player":"Baltimore Ravens",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":7.0,
+    "ADP":104.0,
+    "Rank":122,
+    "KEPT":false
+  },
+  {
+    "Player":"Dalton Kincaid",
+    "POS":"TE",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":126.0,
+    "Rank":123,
+    "KEPT":false
+  },
+  {
+    "Player":"Jonnu Smith",
+    "POS":"TE",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":169.0,
+    "Rank":124,
+    "KEPT":false
+  },
+  {
+    "Player":"C.J. Stroud",
+    "POS":"QB",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":142.0,
+    "Rank":125,
+    "KEPT":false
+  },
+  {
+    "Player":"Jake Bates",
+    "POS":"K",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":93.0,
+    "Rank":126,
+    "KEPT":false
+  },
+  {
+    "Player":"Jordan Love",
+    "POS":"QB",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":128.0,
+    "Rank":127,
+    "KEPT":false
+  },
+  {
+    "Player":"Cameron Dicker",
+    "POS":"K",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":109.0,
+    "Rank":128,
+    "KEPT":false
+  },
+  {
+    "Player":"Dallas Goedert",
+    "POS":"TE",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":115.0,
+    "Rank":129,
+    "KEPT":false
+  },
+  {
+    "Player":"Drake Maye",
+    "POS":"QB",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":134.0,
+    "Rank":130,
+    "KEPT":false
+  },
+  {
+    "Player":"Pittsburgh Steelers",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":5.0,
+    "ADP":82.0,
+    "Rank":131,
+    "KEPT":false
+  },
+  {
+    "Player":"Kyle Pitts Sr.",
+    "POS":"TE",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":133.0,
+    "Rank":132,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyjae Spears",
+    "POS":"RB",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":143.0,
+    "Rank":133,
+    "KEPT":false
+  },
+  {
+    "Player":"Darnell Mooney",
+    "POS":"WR",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":129.0,
+    "Rank":134,
+    "KEPT":false
+  },
+  {
+    "Player":"Rachaad White",
+    "POS":"RB",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":146.0,
+    "Rank":135,
+    "KEPT":false
+  },
+  {
+    "Player":"Jake Ferguson",
+    "POS":"TE",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":144.0,
+    "Rank":136,
+    "KEPT":false
+  },
+  {
+    "Player":"Tank Bigsby",
+    "POS":"RB",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":137.0,
+    "Rank":137,
+    "KEPT":false
+  },
+  {
+    "Player":"Buffalo Bills",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":7.0,
+    "ADP":150.0,
+    "Rank":138,
+    "KEPT":false
+  },
+  {
+    "Player":"Jaydon Blue",
+    "POS":"RB",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":172.0,
+    "Rank":139,
+    "KEPT":false
+  },
+  {
+    "Player":"Austin Ekeler",
+    "POS":"RB",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":125.0,
+    "Rank":140,
+    "KEPT":false
+  },
+  {
+    "Player":"J.J. McCarthy",
+    "POS":"QB",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":135.0,
+    "Rank":141,
+    "KEPT":false
+  },
+  {
+    "Player":"Chase McLaughlin",
+    "POS":"K",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":100.0,
+    "Rank":142,
+    "KEPT":false
+  },
+  {
+    "Player":"Houston Texans",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":6.0,
+    "ADP":84.0,
+    "Rank":143,
+    "KEPT":false
+  },
+  {
+    "Player":"Jayden Higgins",
+    "POS":"WR",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":136.0,
+    "Rank":144,
+    "KEPT":false
+  },
+  {
+    "Player":"Minnesota Vikings",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":6.0,
+    "ADP":107.0,
+    "Rank":145,
+    "KEPT":false
+  },
+  {
+    "Player":"Rashid Shaheed",
+    "POS":"WR",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":131.0,
+    "Rank":146,
+    "KEPT":false
+  },
+  {
+    "Player":"Marvin Mims Jr.",
+    "POS":"WR",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":174.0,
+    "Rank":147,
+    "KEPT":false
+  },
+  {
+    "Player":"Zach Ertz",
+    "POS":"TE",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":158.0,
+    "Rank":148,
+    "KEPT":false
+  },
+  {
+    "Player":"Isaac Guerendo",
+    "POS":"RB",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":192.0,
+    "Rank":149,
+    "KEPT":false
+  },
+  {
+    "Player":"Chris Boswell",
+    "POS":"K",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":140.0,
+    "Rank":150,
+    "KEPT":false
+  },
+  {
+    "Player":"Keenan Allen",
+    "POS":"WR",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":122.0,
+    "Rank":151,
+    "KEPT":false
+  },
+  {
+    "Player":"Trevor Lawrence",
+    "POS":"QB",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":173.0,
+    "Rank":152,
+    "KEPT":false
+  },
+  {
+    "Player":"Trey Benson",
+    "POS":"RB",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":155.0,
+    "Rank":153,
+    "KEPT":false
+  },
+  {
+    "Player":"Bhayshul Tuten",
+    "POS":"RB",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":220.0,
+    "Rank":154,
+    "KEPT":false
+  },
+  {
+    "Player":"Christian Kirk",
+    "POS":"WR",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":227.0,
+    "Rank":155,
+    "KEPT":false
+  },
+  {
+    "Player":"Jerome Ford",
+    "POS":"RB",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":147.0,
+    "Rank":156,
+    "KEPT":false
+  },
+  {
+    "Player":"Nick Chubb",
+    "POS":"RB",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":177.0,
+    "Rank":157,
+    "KEPT":false
+  },
+  {
+    "Player":"Marquise Brown",
+    "POS":"WR",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":171.0,
+    "Rank":158,
+    "KEPT":false
+  },
+  {
+    "Player":"Ka'imi Fairbairn",
+    "POS":"K",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":175.0,
+    "Rank":159,
+    "KEPT":false
+  },
+  {
+    "Player":"Tua Tagovailoa",
+    "POS":"QB",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":163.0,
+    "Rank":160,
+    "KEPT":false
+  },
+  {
+    "Player":"San Francisco 49ers",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":14.0,
+    "ADP":181.0,
+    "Rank":161,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Allgeier",
+    "POS":"RB",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":164.0,
+    "Rank":162,
+    "KEPT":false
+  },
+  {
+    "Player":"Luther Burden III",
+    "POS":"WR",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":189.0,
+    "Rank":163,
+    "KEPT":false
+  },
+  {
+    "Player":"Ray Davis",
+    "POS":"RB",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":203.0,
+    "Rank":164,
+    "KEPT":false
+  },
+  {
+    "Player":"Hunter Henry",
+    "POS":"TE",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":157.0,
+    "Rank":165,
+    "KEPT":false
+  },
+  {
+    "Player":"Detroit Lions",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":8.0,
+    "ADP":127.0,
+    "Rank":166,
+    "KEPT":false
+  },
+  {
+    "Player":"Jake Elliott",
+    "POS":"K",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":138.0,
+    "Rank":167,
+    "KEPT":false
+  },
+  {
+    "Player":"Tre' Harris",
+    "POS":"WR",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":273.0,
+    "Rank":168,
+    "KEPT":false
+  },
+  {
+    "Player":"Rashod Bateman",
+    "POS":"WR",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":184.0,
+    "Rank":169,
+    "KEPT":false
+  },
+  {
+    "Player":"Matthew Stafford",
+    "POS":"QB",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":165.0,
+    "Rank":170,
+    "KEPT":false
+  },
+  {
+    "Player":"Kansas City Chiefs",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":10.0,
+    "ADP":179.0,
+    "Rank":171,
+    "KEPT":false
+  },
+  {
+    "Player":"Braelon Allen",
+    "POS":"RB",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":180.0,
+    "Rank":172,
+    "KEPT":false
+  },
+  {
+    "Player":"Adam Thielen",
+    "POS":"WR",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":153.0,
+    "Rank":173,
+    "KEPT":false
+  },
+  {
+    "Player":"Cameron Ward",
+    "POS":"QB",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":160.0,
+    "Rank":174,
+    "KEPT":false
+  },
+  {
+    "Player":"Harrison Butker",
+    "POS":"K",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":148.0,
+    "Rank":175,
+    "KEPT":false
+  },
+  {
+    "Player":"Dylan Sampson",
+    "POS":"RB",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":162.0,
+    "Rank":176,
+    "KEPT":false
+  },
+  {
+    "Player":"Bryce Young",
+    "POS":"QB",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":186.0,
+    "Rank":177,
+    "KEPT":false
+  },
+  {
+    "Player":"Xavier Legette",
+    "POS":"WR",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":156.0,
+    "Rank":178,
+    "KEPT":false
+  },
+  {
+    "Player":"Michael Penix Jr.",
+    "POS":"QB",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":185.0,
+    "Rank":179,
+    "KEPT":false
+  },
+  {
+    "Player":"Jason Sanders",
+    "POS":"K",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":145.0,
+    "Rank":180,
+    "KEPT":false
+  },
+  {
+    "Player":"Isaiah Likely",
+    "POS":"TE",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":196.0,
+    "Rank":181,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Bass",
+    "POS":"K",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":151.0,
+    "Rank":182,
+    "KEPT":false
+  },
+  {
+    "Player":"Jaylen Wright",
+    "POS":"RB",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":197.0,
+    "Rank":183,
+    "KEPT":false
+  },
+  {
+    "Player":"Wil Lutz",
+    "POS":"K",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":206.0,
+    "Rank":184,
+    "KEPT":false
+  },
+  {
+    "Player":"Seattle Seahawks",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":8.0,
+    "ADP":132.0,
+    "Rank":185,
+    "KEPT":false
+  },
+  {
+    "Player":"Jack Bech",
+    "POS":"WR",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":211.0,
+    "Rank":186,
+    "KEPT":false
+  },
+  {
+    "Player":"Green Bay Packers",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":5.0,
+    "ADP":194.0,
+    "Rank":187,
+    "KEPT":false
+  },
+  {
+    "Player":"Kyle Williams",
+    "POS":"WR",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":217.0,
+    "Rank":188,
+    "KEPT":false
+  },
+  {
+    "Player":"Wan'Dale Robinson",
+    "POS":"WR",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":190.0,
+    "Rank":189,
+    "KEPT":false
+  },
+  {
+    "Player":"Kareem Hunt",
+    "POS":"RB",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":221.0,
+    "Rank":190,
+    "KEPT":false
+  },
+  {
+    "Player":"Brenton Strange",
+    "POS":"TE",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":230.0,
+    "Rank":191,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalen McMillan",
+    "POS":"WR",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":226.0,
+    "Rank":192,
+    "KEPT":false
+  },
+  {
+    "Player":"Geno Smith",
+    "POS":"QB",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":223.0,
+    "Rank":193,
+    "KEPT":false
+  },
+  {
+    "Player":"Pat Freiermuth",
+    "POS":"TE",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":199.0,
+    "Rank":194,
+    "KEPT":false
+  },
+  {
+    "Player":"Cedric Tillman",
+    "POS":"WR",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":166.0,
+    "Rank":195,
+    "KEPT":false
+  },
+  {
+    "Player":"Los Angeles Chargers",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":12.0,
+    "ADP":218.0,
+    "Rank":196,
+    "KEPT":false
+  },
+  {
+    "Player":"Aaron Rodgers",
+    "POS":"QB",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":198.0,
+    "Rank":197,
+    "KEPT":false
+  },
+  {
+    "Player":"Cade Otton",
+    "POS":"TE",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":228.0,
+    "Rank":198,
+    "KEPT":false
+  },
+  {
+    "Player":"Darren Waller",
+    "POS":"TE",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":201.0,
+    "Rank":199,
+    "KEPT":false
+  },
+  {
+    "Player":"Evan McPherson",
+    "POS":"K",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":187.0,
+    "Rank":200,
+    "KEPT":false
+  },
+  {
+    "Player":"Los Angeles Rams",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":8.0,
+    "ADP":210.0,
+    "Rank":201,
+    "KEPT":false
+  },
+  {
+    "Player":"Washington Commanders",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":12.0,
+    "ADP":208.0,
+    "Rank":202,
+    "KEPT":false
+  },
+  {
+    "Player":"Dallas Cowboys",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":10.0,
+    "ADP":195.0,
+    "Rank":203,
+    "KEPT":false
+  },
+  {
+    "Player":"Younghoe Koo",
+    "POS":"K",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":191.0,
+    "Rank":204,
+    "KEPT":false
+  },
+  {
+    "Player":"Cam Little",
+    "POS":"K",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":154.0,
+    "Rank":205,
+    "KEPT":false
+  },
+  {
+    "Player":"Arizona Cardinals",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":8.0,
+    "ADP":202.0,
+    "Rank":206,
+    "KEPT":false
+  },
+  {
+    "Player":"New York Giants",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":14.0,
+    "ADP":182.0,
+    "Rank":207,
+    "KEPT":false
+  },
+  {
+    "Player":"New England Patriots",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":14.0,
+    "ADP":149.0,
+    "Rank":208,
+    "KEPT":false
+  },
+  {
+    "Player":"Mike Gesicki",
+    "POS":"TE",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":236.0,
+    "Rank":209,
+    "KEPT":false
+  },
+  {
+    "Player":"Anthony Richardson Sr.",
+    "POS":"QB",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":256.0,
+    "Rank":210,
+    "KEPT":false
+  },
+  {
+    "Player":"New York Jets",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":9.0,
+    "ADP":178.0,
+    "Rank":211,
+    "KEPT":false
+  },
+  {
+    "Player":"Justice Hill",
+    "POS":"RB",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":320.0,
+    "Rank":212,
+    "KEPT":false
+  },
+  {
+    "Player":"Rico Dowdle",
+    "POS":"RB",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":213,
+    "KEPT":false
+  },
+  {
+    "Player":"Will Reichard",
+    "POS":"K",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":214.0,
+    "Rank":214,
+    "KEPT":false
+  },
+  {
+    "Player":"DeAndre Hopkins",
+    "POS":"WR",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":213.0,
+    "Rank":215,
+    "KEPT":false
+  },
+  {
+    "Player":"Tampa Bay Buccaneers",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":9.0,
+    "ADP":193.0,
+    "Rank":216,
+    "KEPT":false
+  },
+  {
+    "Player":"Jake Moody",
+    "POS":"K",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":216.0,
+    "Rank":217,
+    "KEPT":false
+  },
+  {
+    "Player":"Quentin Johnston",
+    "POS":"WR",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":218,
+    "KEPT":false
+  },
+  {
+    "Player":"Sam Darnold",
+    "POS":"QB",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":207.0,
+    "Rank":219,
+    "KEPT":false
+  },
+  {
+    "Player":"Romeo Doubs",
+    "POS":"WR",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":220,
+    "KEPT":false
+  },
+  {
+    "Player":"Will Shipley",
+    "POS":"RB",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":341.0,
+    "Rank":221,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Loop",
+    "POS":"K",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":167.0,
+    "Rank":222,
+    "KEPT":false
+  },
+  {
+    "Player":"Chig Okonkwo",
+    "POS":"TE",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":188.0,
+    "Rank":223,
+    "KEPT":false
+  },
+  {
+    "Player":"DeMario Douglas",
+    "POS":"WR",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":224,
+    "KEPT":false
+  },
+  {
+    "Player":"Chicago Bears",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":5.0,
+    "ADP":200.0,
+    "Rank":225,
+    "KEPT":false
+  },
+  {
+    "Player":"Matt Gay",
+    "POS":"K",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":170.0,
+    "Rank":226,
+    "KEPT":false
+  },
+  {
+    "Player":"Roschon Johnson",
+    "POS":"RB",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":227,
+    "KEPT":false
+  },
+  {
+    "Player":"Daniel Carlson",
+    "POS":"K",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":215.0,
+    "Rank":228,
+    "KEPT":false
+  },
+  {
+    "Player":"Elijah Arroyo",
+    "POS":"TE",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":238.0,
+    "Rank":229,
+    "KEPT":false
+  },
+  {
+    "Player":"Dalton Schultz",
+    "POS":"TE",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":219.0,
+    "Rank":230,
+    "KEPT":false
+  },
+  {
+    "Player":"Brandon McManus",
+    "POS":"K",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":205.0,
+    "Rank":231,
+    "KEPT":false
+  },
+  {
+    "Player":"Raheem Mostert",
+    "POS":"RB",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":232,
+    "KEPT":false
+  },
+  {
+    "Player":"MarShawn Lloyd",
+    "POS":"RB",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":233,
+    "KEPT":false
+  },
+  {
+    "Player":"Isaac TeSlaa",
+    "POS":"WR",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":234.0,
+    "Rank":234,
+    "KEPT":false
+  },
+  {
+    "Player":"Ja'Tavion Sanders",
+    "POS":"TE",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":265.0,
+    "Rank":235,
+    "KEPT":false
+  },
+  {
+    "Player":"Joshua Palmer",
+    "POS":"WR",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":236,
+    "KEPT":false
+  },
+  {
+    "Player":"Trevor Etienne",
+    "POS":"RB",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":237,
+    "KEPT":false
+  },
+  {
+    "Player":"Kendre Miller",
+    "POS":"RB",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":238,
+    "KEPT":false
+  },
+  {
+    "Player":"Zack Moss",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":356.0,
+    "Rank":239,
+    "KEPT":false
+  },
+  {
+    "Player":"Blake Corum",
+    "POS":"RB",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":240,
+    "KEPT":false
+  },
+  {
+    "Player":"Shedeur Sanders",
+    "POS":"QB",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":183.0,
+    "Rank":241,
+    "KEPT":false
+  },
+  {
+    "Player":"Taysom Hill",
+    "POS":"TE",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":259.0,
+    "Rank":242,
+    "KEPT":false
+  },
+  {
+    "Player":"Tory Horton",
+    "POS":"WR",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":266.0,
+    "Rank":243,
+    "KEPT":false
+  },
+  {
+    "Player":"Mason Taylor",
+    "POS":"TE",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":244,
+    "KEPT":false
+  },
+  {
+    "Player":"Miles Sanders",
+    "POS":"RB",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":245,
+    "KEPT":false
+  },
+  {
+    "Player":"Cincinnati Bengals",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":10.0,
+    "ADP":222.0,
+    "Rank":246,
+    "KEPT":false
+  },
+  {
+    "Player":"Alec Pierce",
+    "POS":"WR",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":247,
+    "KEPT":false
+  },
+  {
+    "Player":"Cleveland Browns",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":9.0,
+    "ADP":212.0,
+    "Rank":248,
+    "KEPT":false
+  },
+  {
+    "Player":"Jaxson Dart",
+    "POS":"QB",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":204.0,
+    "Rank":249,
+    "KEPT":false
+  },
+  {
+    "Player":"DJ Giddens",
+    "POS":"RB",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":250,
+    "KEPT":false
+  },
+  {
+    "Player":"Russell Wilson",
+    "POS":"QB",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":252.0,
+    "Rank":251,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalen Royals",
+    "POS":"WR",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":306.0,
+    "Rank":252,
+    "KEPT":false
+  },
+  {
+    "Player":"Cole Kmet",
+    "POS":"TE",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":233.0,
+    "Rank":253,
+    "KEPT":false
+  },
+  {
+    "Player":"Calvin Austin III",
+    "POS":"WR",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":254,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Lockett",
+    "POS":"WR",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":248.0,
+    "Rank":255,
+    "KEPT":false
+  },
+  {
+    "Player":"Dont'e Thornton Jr.",
+    "POS":"WR",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":256,
+    "KEPT":false
+  },
+  {
+    "Player":"Elijah Mitchell",
+    "POS":"RB",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":257,
+    "KEPT":false
+  },
+  {
+    "Player":"Joshua Karty",
+    "POS":"K",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":261.0,
+    "Rank":258,
+    "KEPT":false
+  },
+  {
+    "Player":"Indianapolis Colts",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":11.0,
+    "ADP":168.0,
+    "Rank":259,
+    "KEPT":false
+  },
+  {
+    "Player":"Keaton Mitchell",
+    "POS":"RB",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":260,
+    "KEPT":false
+  },
+  {
+    "Player":"Jacory Croskey-Merritt",
+    "POS":"RB",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":261,
+    "KEPT":false
+  },
+  {
+    "Player":"Jaleel McLaughlin",
+    "POS":"RB",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":262,
+    "KEPT":false
+  },
+  {
+    "Player":"Kayshon Boutte",
+    "POS":"WR",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":303.0,
+    "Rank":263,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalen Milroe",
+    "POS":"QB",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":242.0,
+    "Rank":264,
+    "KEPT":false
+  },
+  {
+    "Player":"Kyle Monangai",
+    "POS":"RB",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":265,
+    "KEPT":false
+  },
+  {
+    "Player":"Las Vegas Raiders",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":8.0,
+    "ADP":231.0,
+    "Rank":266,
+    "KEPT":false
+  },
+  {
+    "Player":"Noah Gray",
+    "POS":"TE",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":254.0,
+    "Rank":267,
+    "KEPT":false
+  },
+  {
+    "Player":"Miami Dolphins",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":12.0,
+    "ADP":251.0,
+    "Rank":268,
+    "KEPT":false
+  },
+  {
+    "Player":"Jaylin Noel",
+    "POS":"WR",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":269,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Higbee",
+    "POS":"TE",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":244.0,
+    "Rank":270,
+    "KEPT":false
+  },
+  {
+    "Player":"Darius Slayton",
+    "POS":"WR",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":271,
+    "KEPT":false
+  },
+  {
+    "Player":"New Orleans Saints",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":11.0,
+    "ADP":237.0,
+    "Rank":272,
+    "KEPT":false
+  },
+  {
+    "Player":"Justin Tucker",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":209.0,
+    "Rank":273,
+    "KEPT":false
+  },
+  {
+    "Player":"Joe Flacco",
+    "POS":"QB",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":274.0,
+    "Rank":274,
+    "KEPT":false
+  },
+  {
+    "Player":"Woody Marks",
+    "POS":"RB",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":275,
+    "KEPT":false
+  },
+  {
+    "Player":"Brashard Smith",
+    "POS":"RB",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":276,
+    "KEPT":false
+  },
+  {
+    "Player":"Dyami Brown",
+    "POS":"WR",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":277,
+    "KEPT":false
+  },
+  {
+    "Player":"Roman Wilson",
+    "POS":"WR",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":300.0,
+    "Rank":278,
+    "KEPT":false
+  },
+  {
+    "Player":"Jordan James",
+    "POS":"RB",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":279,
+    "KEPT":false
+  },
+  {
+    "Player":"Pat Bryant",
+    "POS":"WR",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":280,
+    "KEPT":false
+  },
+  {
+    "Player":"Jacksonville Jaguars",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":8.0,
+    "ADP":240.0,
+    "Rank":281,
+    "KEPT":false
+  },
+  {
+    "Player":"Ollie Gordon II",
+    "POS":"RB",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":282,
+    "KEPT":false
+  },
+  {
+    "Player":"Jarquez Hunter",
+    "POS":"RB",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":283,
+    "KEPT":false
+  },
+  {
+    "Player":"Tennessee Titans",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":10.0,
+    "ADP":246.0,
+    "Rank":284,
+    "KEPT":false
+  },
+  {
+    "Player":"Tahj Brooks",
+    "POS":"RB",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":285,
+    "KEPT":false
+  },
+  {
+    "Player":"Dontayvion Wicks",
+    "POS":"WR",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":346.0,
+    "Rank":286,
+    "KEPT":false
+  },
+  {
+    "Player":"Troy Franklin",
+    "POS":"WR",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":295.0,
+    "Rank":287,
+    "KEPT":false
+  },
+  {
+    "Player":"Atlanta Falcons",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":5.0,
+    "ADP":225.0,
+    "Rank":288,
+    "KEPT":false
+  },
+  {
+    "Player":"Terrance Ferguson",
+    "POS":"TE",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":290.0,
+    "Rank":289,
+    "KEPT":false
+  },
+  {
+    "Player":"Jason Myers",
+    "POS":"K",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":235.0,
+    "Rank":290,
+    "KEPT":false
+  },
+  {
+    "Player":"Cairo Santos",
+    "POS":"K",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":176.0,
+    "Rank":291,
+    "KEPT":false
+  },
+  {
+    "Player":"Noah Fant",
+    "POS":"TE",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":359.0,
+    "Rank":292,
+    "KEPT":false
+  },
+  {
+    "Player":"Devin Neal",
+    "POS":"RB",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":293,
+    "KEPT":false
+  },
+  {
+    "Player":"Elic Ayomanor",
+    "POS":"WR",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":294,
+    "KEPT":false
+  },
+  {
+    "Player":"Devin Singletary",
+    "POS":"RB",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":295,
+    "KEPT":false
+  },
+  {
+    "Player":"Samaje Perine",
+    "POS":"RB",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":296,
+    "KEPT":false
+  },
+  {
+    "Player":"A.J. Dillon",
+    "POS":"RB",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":297,
+    "KEPT":false
+  },
+  {
+    "Player":"Juwan Johnson",
+    "POS":"TE",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":298,
+    "KEPT":false
+  },
+  {
+    "Player":"Andrei Iosivas",
+    "POS":"WR",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":299,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalen Coker",
+    "POS":"WR",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":300,
+    "KEPT":false
+  },
+  {
+    "Player":"Diontae Johnson",
+    "POS":"WR",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":301,
+    "KEPT":false
+  },
+  {
+    "Player":"Ray-Ray McCloud III",
+    "POS":"WR",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":302,
+    "KEPT":false
+  },
+  {
+    "Player":"Theo Johnson",
+    "POS":"TE",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":468.0,
+    "Rank":303,
+    "KEPT":false
+  },
+  {
+    "Player":"Ty Johnson",
+    "POS":"RB",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":304,
+    "KEPT":false
+  },
+  {
+    "Player":"Antonio Gibson",
+    "POS":"RB",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":305,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalen Nailor",
+    "POS":"WR",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":306,
+    "KEPT":false
+  },
+  {
+    "Player":"Adonai Mitchell",
+    "POS":"WR",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":307,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Shough",
+    "POS":"QB",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":308,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Conklin",
+    "POS":"TE",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":309,
+    "KEPT":false
+  },
+  {
+    "Player":"Sean Tucker",
+    "POS":"RB",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":310,
+    "KEPT":false
+  },
+  {
+    "Player":"Michael Wilson",
+    "POS":"WR",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":311,
+    "KEPT":false
+  },
+  {
+    "Player":"Luke McCaffrey",
+    "POS":"WR",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":267.0,
+    "Rank":312,
+    "KEPT":false
+  },
+  {
+    "Player":"Audric Estime",
+    "POS":"RB",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":425.0,
+    "Rank":313,
+    "KEPT":false
+  },
+  {
+    "Player":"Dawson Knox",
+    "POS":"TE",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":229.0,
+    "Rank":314,
+    "KEPT":false
+  },
+  {
+    "Player":"Amari Cooper",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":315,
+    "KEPT":false
+  },
+  {
+    "Player":"Kirk Cousins",
+    "POS":"QB",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":257.0,
+    "Rank":316,
+    "KEPT":false
+  },
+  {
+    "Player":"Andy Borregales",
+    "POS":"K",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":247.0,
+    "Rank":317,
+    "KEPT":false
+  },
+  {
+    "Player":"Tank Dell",
+    "POS":"WR",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":258.0,
+    "Rank":318,
+    "KEPT":false
+  },
+  {
+    "Player":"Tutu Atwell",
+    "POS":"WR",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":319,
+    "KEPT":false
+  },
+  {
+    "Player":"Daniel Jones",
+    "POS":"QB",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":320,
+    "KEPT":false
+  },
+  {
+    "Player":"Dameon Pierce",
+    "POS":"RB",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":397.0,
+    "Rank":321,
+    "KEPT":false
+  },
+  {
+    "Player":"Graham Gano",
+    "POS":"K",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":232.0,
+    "Rank":322,
+    "KEPT":false
+  },
+  {
+    "Player":"Blake Grupe",
+    "POS":"K",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":263.0,
+    "Rank":323,
+    "KEPT":false
+  },
+  {
+    "Player":"Carolina Panthers",
+    "POS":"DST",
+    "Team":"DST",
+    "Bye":14.0,
+    "ADP":224.0,
+    "Rank":324,
+    "KEPT":false
+  },
+  {
+    "Player":"Marquez Valdes-Scantling",
+    "POS":"WR",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":325,
+    "KEPT":false
+  },
+  {
+    "Player":"Harold Fannin Jr.",
+    "POS":"TE",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":312.0,
+    "Rank":326,
+    "KEPT":false
+  },
+  {
+    "Player":"Chad Ryland",
+    "POS":"K",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":289.0,
+    "Rank":327,
+    "KEPT":false
+  },
+  {
+    "Player":"Hunter Renfrow",
+    "POS":"WR",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":241.0,
+    "Rank":328,
+    "KEPT":false
+  },
+  {
+    "Player":"Dustin Hopkins",
+    "POS":"K",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":245.0,
+    "Rank":329,
+    "KEPT":false
+  },
+  {
+    "Player":"Jameis Winston",
+    "POS":"QB",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":268.0,
+    "Rank":330,
+    "KEPT":false
+  },
+  {
+    "Player":"Christian Watson",
+    "POS":"WR",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":331,
+    "KEPT":false
+  },
+  {
+    "Player":"Luke Musgrave",
+    "POS":"TE",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":275.0,
+    "Rank":332,
+    "KEPT":false
+  },
+  {
+    "Player":"AJ Barner",
+    "POS":"TE",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":278.0,
+    "Rank":333,
+    "KEPT":false
+  },
+  {
+    "Player":"Michael Mayer",
+    "POS":"TE",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":334,
+    "KEPT":false
+  },
+  {
+    "Player":"Emanuel Wilson",
+    "POS":"RB",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":335,
+    "KEPT":false
+  },
+  {
+    "Player":"Elijah Moore",
+    "POS":"WR",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":331.0,
+    "Rank":336,
+    "KEPT":false
+  },
+  {
+    "Player":"Darnell Washington",
+    "POS":"TE",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":255.0,
+    "Rank":337,
+    "KEPT":false
+  },
+  {
+    "Player":"Jahan Dotson",
+    "POS":"WR",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":253.0,
+    "Rank":338,
+    "KEPT":false
+  },
+  {
+    "Player":"Joey Slye",
+    "POS":"K",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":298.0,
+    "Rank":339,
+    "KEPT":false
+  },
+  {
+    "Player":"Zamir White",
+    "POS":"RB",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":277.0,
+    "Rank":340,
+    "KEPT":false
+  },
+  {
+    "Player":"Joe Milton III",
+    "POS":"QB",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":307.0,
+    "Rank":341,
+    "KEPT":false
+  },
+  {
+    "Player":"Jordan Whittington",
+    "POS":"WR",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":342,
+    "KEPT":false
+  },
+  {
+    "Player":"Tim Patrick",
+    "POS":"WR",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":286.0,
+    "Rank":343,
+    "KEPT":false
+  },
+  {
+    "Player":"KaVontae Turpin",
+    "POS":"WR",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":472.0,
+    "Rank":344,
+    "KEPT":false
+  },
+  {
+    "Player":"Tanner McKee",
+    "POS":"QB",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":281.0,
+    "Rank":345,
+    "KEPT":false
+  },
+  {
+    "Player":"Austin Hooper",
+    "POS":"TE",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":284.0,
+    "Rank":346,
+    "KEPT":false
+  },
+  {
+    "Player":"Will Dissly",
+    "POS":"TE",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":353.0,
+    "Rank":347,
+    "KEPT":false
+  },
+  {
+    "Player":"Matthew Wright",
+    "POS":"K",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":348.0,
+    "Rank":348,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalen Tolbert",
+    "POS":"WR",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":349,
+    "KEPT":false
+  },
+  {
+    "Player":"Spencer Shrader",
+    "POS":"K",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":328.0,
+    "Rank":350,
+    "KEPT":false
+  },
+  {
+    "Player":"JuJu Smith-Schuster",
+    "POS":"WR",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":270.0,
+    "Rank":351,
+    "KEPT":false
+  },
+  {
+    "Player":"Devaughn Vele",
+    "POS":"WR",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":448.0,
+    "Rank":352,
+    "KEPT":false
+  },
+  {
+    "Player":"Ben Sinnott",
+    "POS":"TE",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":353,
+    "KEPT":false
+  },
+  {
+    "Player":"Damien Martinez",
+    "POS":"RB",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":426.0,
+    "Rank":354,
+    "KEPT":false
+  },
+  {
+    "Player":"Mason Rudolph",
+    "POS":"QB",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":299.0,
+    "Rank":355,
+    "KEPT":false
+  },
+  {
+    "Player":"Jimmy Horn Jr.",
+    "POS":"WR",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":269.0,
+    "Rank":356,
+    "KEPT":false
+  },
+  {
+    "Player":"Olamide Zaccheaus",
+    "POS":"WR",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":333.0,
+    "Rank":357,
+    "KEPT":false
+  },
+  {
+    "Player":"Tre Tucker",
+    "POS":"WR",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":358,
+    "KEPT":false
+  },
+  {
+    "Player":"Mack Hollins",
+    "POS":"WR",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":294.0,
+    "Rank":359,
+    "KEPT":false
+  },
+  {
+    "Player":"Xavier Restrepo",
+    "POS":"WR",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":500.0,
+    "Rank":360,
+    "KEPT":false
+  },
+  {
+    "Player":"Malik Willis",
+    "POS":"QB",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":314.0,
+    "Rank":361,
+    "KEPT":false
+  },
+  {
+    "Player":"Curtis Samuel",
+    "POS":"WR",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":366.0,
+    "Rank":362,
+    "KEPT":false
+  },
+  {
+    "Player":"Nick Westbrook-Ikhine",
+    "POS":"WR",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":363,
+    "KEPT":false
+  },
+  {
+    "Player":"Allen Lazard",
+    "POS":"WR",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":364,
+    "KEPT":false
+  },
+  {
+    "Player":"Nick Folk",
+    "POS":"K",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":249.0,
+    "Rank":365,
+    "KEPT":false
+  },
+  {
+    "Player":"Luke Schoonmaker",
+    "POS":"TE",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":301.0,
+    "Rank":366,
+    "KEPT":false
+  },
+  {
+    "Player":"Elijah Higgins",
+    "POS":"TE",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":318.0,
+    "Rank":367,
+    "KEPT":false
+  },
+  {
+    "Player":"Will Howard",
+    "POS":"QB",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":330.0,
+    "Rank":368,
+    "KEPT":false
+  },
+  {
+    "Player":"Josh Oliver",
+    "POS":"TE",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":326.0,
+    "Rank":369,
+    "KEPT":false
+  },
+  {
+    "Player":"Caden Davis",
+    "POS":"K",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":262.0,
+    "Rank":370,
+    "KEPT":false
+  },
+  {
+    "Player":"Craig Reynolds",
+    "POS":"RB",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":329.0,
+    "Rank":371,
+    "KEPT":false
+  },
+  {
+    "Player":"Julian Hill",
+    "POS":"TE",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":293.0,
+    "Rank":372,
+    "KEPT":false
+  },
+  {
+    "Player":"Jake Bobo",
+    "POS":"WR",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":285.0,
+    "Rank":373,
+    "KEPT":false
+  },
+  {
+    "Player":"Tez Johnson",
+    "POS":"WR",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":351.0,
+    "Rank":374,
+    "KEPT":false
+  },
+  {
+    "Player":"Jimmy Garoppolo",
+    "POS":"QB",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":340.0,
+    "Rank":375,
+    "KEPT":false
+  },
+  {
+    "Player":"Ryan Fitzgerald",
+    "POS":"K",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":250.0,
+    "Rank":376,
+    "KEPT":false
+  },
+  {
+    "Player":"Jermar Jefferson",
+    "POS":"RB",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":243.0,
+    "Rank":377,
+    "KEPT":false
+  },
+  {
+    "Player":"Brandin Cooks",
+    "POS":"WR",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":378,
+    "KEPT":false
+  },
+  {
+    "Player":"Robert Woods",
+    "POS":"WR",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":334.0,
+    "Rank":379,
+    "KEPT":false
+  },
+  {
+    "Player":"Brock Wright",
+    "POS":"TE",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":297.0,
+    "Rank":380,
+    "KEPT":false
+  },
+  {
+    "Player":"KeAndre Lambert-Smith",
+    "POS":"WR",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":296.0,
+    "Rank":381,
+    "KEPT":false
+  },
+  {
+    "Player":"Spencer Rattler",
+    "POS":"QB",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":370.0,
+    "Rank":382,
+    "KEPT":false
+  },
+  {
+    "Player":"Grant Calcaterra",
+    "POS":"TE",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":317.0,
+    "Rank":383,
+    "KEPT":false
+  },
+  {
+    "Player":"Oronde Gadsden II",
+    "POS":"TE",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":384,
+    "KEPT":false
+  },
+  {
+    "Player":"Harrison Mevis",
+    "POS":"K",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":239.0,
+    "Rank":385,
+    "KEPT":false
+  },
+  {
+    "Player":"Ty Chandler",
+    "POS":"RB",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":343.0,
+    "Rank":386,
+    "KEPT":false
+  },
+  {
+    "Player":"Jarrett Stidham",
+    "POS":"QB",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":395.0,
+    "Rank":387,
+    "KEPT":false
+  },
+  {
+    "Player":"Tai Felton",
+    "POS":"WR",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":365.0,
+    "Rank":388,
+    "KEPT":false
+  },
+  {
+    "Player":"Mitchell Trubisky",
+    "POS":"QB",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":336.0,
+    "Rank":389,
+    "KEPT":false
+  },
+  {
+    "Player":"Mac Jones",
+    "POS":"QB",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":355.0,
+    "Rank":390,
+    "KEPT":false
+  },
+  {
+    "Player":"Parker Romo",
+    "POS":"K",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":319.0,
+    "Rank":391,
+    "KEPT":false
+  },
+  {
+    "Player":"Odell Beckham Jr.",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":271.0,
+    "Rank":392,
+    "KEPT":false
+  },
+  {
+    "Player":"Kalif Raymond",
+    "POS":"WR",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":327.0,
+    "Rank":393,
+    "KEPT":false
+  },
+  {
+    "Player":"Carson Steele",
+    "POS":"RB",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":321.0,
+    "Rank":394,
+    "KEPT":false
+  },
+  {
+    "Player":"Deshaun Watson",
+    "POS":"QB",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":260.0,
+    "Rank":395,
+    "KEPT":false
+  },
+  {
+    "Player":"Demarcus Robinson",
+    "POS":"WR",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":437.0,
+    "Rank":396,
+    "KEPT":false
+  },
+  {
+    "Player":"Parker Washington",
+    "POS":"WR",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":397,
+    "KEPT":false
+  },
+  {
+    "Player":"Kenneth Gainwell",
+    "POS":"RB",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":398,
+    "KEPT":false
+  },
+  {
+    "Player":"Joshua Dobbs",
+    "POS":"QB",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":280.0,
+    "Rank":399,
+    "KEPT":false
+  },
+  {
+    "Player":"Tommy Tremble",
+    "POS":"TE",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":332.0,
+    "Rank":400,
+    "KEPT":false
+  },
+  {
+    "Player":"Andy Dalton",
+    "POS":"QB",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":345.0,
+    "Rank":401,
+    "KEPT":false
+  },
+  {
+    "Player":"Jude McAtamney",
+    "POS":"K",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":282.0,
+    "Rank":402,
+    "KEPT":false
+  },
+  {
+    "Player":"Greg Joseph",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":392.0,
+    "Rank":403,
+    "KEPT":false
+  },
+  {
+    "Player":"David Moore",
+    "POS":"WR",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":405.0,
+    "Rank":404,
+    "KEPT":false
+  },
+  {
+    "Player":"Savion Williams",
+    "POS":"WR",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":409.0,
+    "Rank":405,
+    "KEPT":false
+  },
+  {
+    "Player":"Deuce Vaughn",
+    "POS":"RB",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":374.0,
+    "Rank":406,
+    "KEPT":false
+  },
+  {
+    "Player":"Efton Chism III",
+    "POS":"WR",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":291.0,
+    "Rank":407,
+    "KEPT":false
+  },
+  {
+    "Player":"J.J. Taylor",
+    "POS":"RB",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":288.0,
+    "Rank":408,
+    "KEPT":false
+  },
+  {
+    "Player":"Quinn Ewers",
+    "POS":"QB",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":305.0,
+    "Rank":409,
+    "KEPT":false
+  },
+  {
+    "Player":"Cooper Rush",
+    "POS":"QB",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":371.0,
+    "Rank":410,
+    "KEPT":false
+  },
+  {
+    "Player":"Jermaine Burton",
+    "POS":"WR",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":473.0,
+    "Rank":411,
+    "KEPT":false
+  },
+  {
+    "Player":"Noah Brown",
+    "POS":"WR",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":412,
+    "KEPT":false
+  },
+  {
+    "Player":"Kendrick Bourne",
+    "POS":"WR",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":325.0,
+    "Rank":413,
+    "KEPT":false
+  },
+  {
+    "Player":"LaJohntay Wester",
+    "POS":"WR",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":287.0,
+    "Rank":414,
+    "KEPT":false
+  },
+  {
+    "Player":"Adam Trautman",
+    "POS":"TE",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":350.0,
+    "Rank":415,
+    "KEPT":false
+  },
+  {
+    "Player":"Kenny Pickett",
+    "POS":"QB",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":416,
+    "KEPT":false
+  },
+  {
+    "Player":"Mecole Hardman Jr.",
+    "POS":"WR",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":342.0,
+    "Rank":417,
+    "KEPT":false
+  },
+  {
+    "Player":"Leonard Fournette",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":369.0,
+    "Rank":418,
+    "KEPT":false
+  },
+  {
+    "Player":"Malik Washington",
+    "POS":"WR",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":419,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalin Hyatt",
+    "POS":"WR",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":311.0,
+    "Rank":420,
+    "KEPT":false
+  },
+  {
+    "Player":"Ainias Smith",
+    "POS":"WR",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":360.0,
+    "Rank":421,
+    "KEPT":false
+  },
+  {
+    "Player":"Gardner Minshew II",
+    "POS":"QB",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":349.0,
+    "Rank":422,
+    "KEPT":false
+  },
+  {
+    "Player":"Kyle Juszczyk",
+    "POS":"RB",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":423,
+    "KEPT":false
+  },
+  {
+    "Player":"Tommy DeVito",
+    "POS":"QB",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":283.0,
+    "Rank":424,
+    "KEPT":false
+  },
+  {
+    "Player":"Drew Lock",
+    "POS":"QB",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":384.0,
+    "Rank":425,
+    "KEPT":false
+  },
+  {
+    "Player":"Mo Alie-Cox",
+    "POS":"TE",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":416.0,
+    "Rank":426,
+    "KEPT":false
+  },
+  {
+    "Player":"Mitchell Evans",
+    "POS":"TE",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":309.0,
+    "Rank":427,
+    "KEPT":false
+  },
+  {
+    "Player":"Jordan Travis",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":264.0,
+    "Rank":428,
+    "KEPT":false
+  },
+  {
+    "Player":"Jake Browning",
+    "POS":"QB",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":408.0,
+    "Rank":429,
+    "KEPT":false
+  },
+  {
+    "Player":"Kadarius Toney",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":313.0,
+    "Rank":430,
+    "KEPT":false
+  },
+  {
+    "Player":"Trey Lance",
+    "POS":"QB",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":379.0,
+    "Rank":431,
+    "KEPT":false
+  },
+  {
+    "Player":"Zach Wilson",
+    "POS":"QB",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":347.0,
+    "Rank":432,
+    "KEPT":false
+  },
+  {
+    "Player":"Zane Gonzalez",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":364.0,
+    "Rank":433,
+    "KEPT":false
+  },
+  {
+    "Player":"Marcus Mariota",
+    "POS":"QB",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":434,
+    "KEPT":false
+  },
+  {
+    "Player":"Cam Akers",
+    "POS":"RB",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":476.0,
+    "Rank":436,
+    "KEPT":false
+  },
+  {
+    "Player":"Mason Crosby",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":276.0,
+    "Rank":437,
+    "KEPT":false
+  },
+  {
+    "Player":"C.J. Ham",
+    "POS":"RB",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":338.0,
+    "Rank":438,
+    "KEPT":false
+  },
+  {
+    "Player":"John Samuel Shenker",
+    "POS":"TE",
+    "Team":null,
+    "Bye":null,
+    "ADP":279.0,
+    "Rank":439,
+    "KEPT":false
+  },
+  {
+    "Player":"Daniel Bellinger",
+    "POS":"TE",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":322.0,
+    "Rank":440,
+    "KEPT":false
+  },
+  {
+    "Player":"Hendon Hooker",
+    "POS":"QB",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":324.0,
+    "Rank":441,
+    "KEPT":false
+  },
+  {
+    "Player":"Gabe Davis",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":442,
+    "KEPT":false
+  },
+  {
+    "Player":"Sam Howell",
+    "POS":"QB",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":419.0,
+    "Rank":443,
+    "KEPT":false
+  },
+  {
+    "Player":"Jamari Thrash",
+    "POS":"WR",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":417.0,
+    "Rank":444,
+    "KEPT":false
+  },
+  {
+    "Player":"Ezekiel Elliott",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":292.0,
+    "Rank":445,
+    "KEPT":false
+  },
+  {
+    "Player":"Jaylin Lane",
+    "POS":"WR",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":386.0,
+    "Rank":446,
+    "KEPT":false
+  },
+  {
+    "Player":"Patrick Ricard",
+    "POS":"RB",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":385.0,
+    "Rank":447,
+    "KEPT":false
+  },
+  {
+    "Player":"Quinn Nordin",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":448,
+    "KEPT":false
+  },
+  {
+    "Player":"Hunter Kampmoyer",
+    "POS":"TE",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":449,
+    "KEPT":false
+  },
+  {
+    "Player":"Kobe Lewis",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":450,
+    "KEPT":false
+  },
+  {
+    "Player":"Khalil Herbert",
+    "POS":"RB",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":414.0,
+    "Rank":451,
+    "KEPT":false
+  },
+  {
+    "Player":"Daylen Baldwin",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":452,
+    "KEPT":false
+  },
+  {
+    "Player":"Zach Ojile",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":453,
+    "KEPT":false
+  },
+  {
+    "Player":"Sterling Shepard",
+    "POS":"WR",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":456.0,
+    "Rank":454,
+    "KEPT":false
+  },
+  {
+    "Player":"D.J. Montgomery",
+    "POS":"WR",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":357.0,
+    "Rank":455,
+    "KEPT":false
+  },
+  {
+    "Player":"Equanimeous St. Brown",
+    "POS":"WR",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":302.0,
+    "Rank":456,
+    "KEPT":false
+  },
+  {
+    "Player":"Matt Barkley",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":304.0,
+    "Rank":457,
+    "KEPT":false
+  },
+  {
+    "Player":"Lil'Jordan Humphrey",
+    "POS":"WR",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":362.0,
+    "Rank":458,
+    "KEPT":false
+  },
+  {
+    "Player":"Drew Sample",
+    "POS":"TE",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":436.0,
+    "Rank":459,
+    "KEPT":false
+  },
+  {
+    "Player":"Ricky White III",
+    "POS":"WR",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":461,
+    "KEPT":false
+  },
+  {
+    "Player":"Ben DiNucci",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":308.0,
+    "Rank":462,
+    "KEPT":false
+  },
+  {
+    "Player":"Kyle Shurmur",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":463,
+    "KEPT":false
+  },
+  {
+    "Player":"Nathan Rourke",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":310.0,
+    "Rank":464,
+    "KEPT":false
+  },
+  {
+    "Player":"Taysir Mack",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":465,
+    "KEPT":false
+  },
+  {
+    "Player":"Keric Wheatfall",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":466,
+    "KEPT":false
+  },
+  {
+    "Player":"Cade York",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":423.0,
+    "Rank":467,
+    "KEPT":false
+  },
+  {
+    "Player":"DeWayne McBride",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":315.0,
+    "Rank":468,
+    "KEPT":false
+  },
+  {
+    "Player":"Gunnar Helm",
+    "POS":"TE",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":396.0,
+    "Rank":469,
+    "KEPT":false
+  },
+  {
+    "Player":"Adrian Killins Jr.",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":470,
+    "KEPT":false
+  },
+  {
+    "Player":"Ja'Corey Brooks",
+    "POS":"WR",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":316.0,
+    "Rank":471,
+    "KEPT":false
+  },
+  {
+    "Player":"Tylan Wallace",
+    "POS":"WR",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":399.0,
+    "Rank":472,
+    "KEPT":false
+  },
+  {
+    "Player":"Jake Herslow",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":473,
+    "KEPT":false
+  },
+  {
+    "Player":"Hassan Hall",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":474,
+    "KEPT":false
+  },
+  {
+    "Player":"Jordan Moore",
+    "POS":"WR",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":475,
+    "KEPT":false
+  },
+  {
+    "Player":"Anders Carlson",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":476,
+    "KEPT":false
+  },
+  {
+    "Player":"Greg Dortch",
+    "POS":"WR",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":477,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalen Guyton",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":478,
+    "KEPT":false
+  },
+  {
+    "Player":"Dalvin Cook",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":323.0,
+    "Rank":479,
+    "KEPT":false
+  },
+  {
+    "Player":"Jordan Bly",
+    "POS":"WR",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":480,
+    "KEPT":false
+  },
+  {
+    "Player":"Josh Reynolds",
+    "POS":"WR",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":482,
+    "KEPT":false
+  },
+  {
+    "Player":"Julius Chestnut",
+    "POS":"RB",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":368.0,
+    "Rank":483,
+    "KEPT":false
+  },
+  {
+    "Player":"Frank Gore Jr.",
+    "POS":"RB",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":398.0,
+    "Rank":484,
+    "KEPT":false
+  },
+  {
+    "Player":"Van Jefferson",
+    "POS":"WR",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":485,
+    "KEPT":false
+  },
+  {
+    "Player":"Carson Wentz",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":394.0,
+    "Rank":486,
+    "KEPT":false
+  },
+  {
+    "Player":"Max Duggan",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":335.0,
+    "Rank":487,
+    "KEPT":false
+  },
+  {
+    "Player":"Jonathan Mingo",
+    "POS":"WR",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":422.0,
+    "Rank":488,
+    "KEPT":false
+  },
+  {
+    "Player":"Cade Stover",
+    "POS":"TE",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":339.0,
+    "Rank":489,
+    "KEPT":false
+  },
+  {
+    "Player":"Jeremy McNichols",
+    "POS":"RB",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":438.0,
+    "Rank":490,
+    "KEPT":false
+  },
+  {
+    "Player":"Braxton Berrios",
+    "POS":"WR",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":344.0,
+    "Rank":491,
+    "KEPT":false
+  },
+  {
+    "Player":"Arian Smith",
+    "POS":"WR",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":406.0,
+    "Rank":492,
+    "KEPT":false
+  },
+  {
+    "Player":"John Ross",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":352.0,
+    "Rank":493,
+    "KEPT":false
+  },
+  {
+    "Player":"Kazmeir Allen",
+    "POS":"WR",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":494,
+    "KEPT":false
+  },
+  {
+    "Player":"Julio Jones",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":354.0,
+    "Rank":495,
+    "KEPT":false
+  },
+  {
+    "Player":"Konata Mumpfield",
+    "POS":"WR",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":496,
+    "KEPT":false
+  },
+  {
+    "Player":"Eddy Pineiro",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":363.0,
+    "Rank":497,
+    "KEPT":false
+  },
+  {
+    "Player":"Connor Heyward",
+    "POS":"TE",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":482.0,
+    "Rank":498,
+    "KEPT":false
+  },
+  {
+    "Player":"George Holani",
+    "POS":"RB",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":382.0,
+    "Rank":499,
+    "KEPT":false
+  },
+  {
+    "Player":"Jason Brownlee",
+    "POS":"WR",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":500,
+    "KEPT":false
+  },
+  {
+    "Player":"Trey Palmer",
+    "POS":"WR",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":461.0,
+    "Rank":501,
+    "KEPT":false
+  },
+  {
+    "Player":"Donovan Edwards",
+    "POS":"RB",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":413.0,
+    "Rank":502,
+    "KEPT":false
+  },
+  {
+    "Player":"Colby Parkinson",
+    "POS":"TE",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":503,
+    "KEPT":false
+  },
+  {
+    "Player":"Nick Mullens",
+    "POS":"QB",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":504,
+    "KEPT":false
+  },
+  {
+    "Player":"Robbie Chosen",
+    "POS":"WR",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":361.0,
+    "Rank":505,
+    "KEPT":false
+  },
+  {
+    "Player":"Darius Cooper",
+    "POS":"WR",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":506,
+    "KEPT":false
+  },
+  {
+    "Player":"Phil Mafah",
+    "POS":"RB",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":507,
+    "KEPT":false
+  },
+  {
+    "Player":"Kalel Mullings",
+    "POS":"RB",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":508,
+    "KEPT":false
+  },
+  {
+    "Player":"Foster Moreau",
+    "POS":"TE",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":509,
+    "KEPT":false
+  },
+  {
+    "Player":"John Bates",
+    "POS":"TE",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":367.0,
+    "Rank":510,
+    "KEPT":false
+  },
+  {
+    "Player":"Cole Beasley",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":511,
+    "KEPT":false
+  },
+  {
+    "Player":"Jordan Watkins",
+    "POS":"WR",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":453.0,
+    "Rank":512,
+    "KEPT":false
+  },
+  {
+    "Player":"Dillon Gabriel",
+    "POS":"QB",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":513,
+    "KEPT":false
+  },
+  {
+    "Player":"Johnny Wilson",
+    "POS":"WR",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":372.0,
+    "Rank":514,
+    "KEPT":false
+  },
+  {
+    "Player":"Jeremy Ruckert",
+    "POS":"TE",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":373.0,
+    "Rank":515,
+    "KEPT":false
+  },
+  {
+    "Player":"Teddy Bridgewater",
+    "POS":"QB",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":375.0,
+    "Rank":516,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyson Bagent",
+    "POS":"QB",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":376.0,
+    "Rank":517,
+    "KEPT":false
+  },
+  {
+    "Player":"Dominic Lovett",
+    "POS":"WR",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":518,
+    "KEPT":false
+  },
+  {
+    "Player":"Stetson Bennett IV",
+    "POS":"QB",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":377.0,
+    "Rank":519,
+    "KEPT":false
+  },
+  {
+    "Player":"Dallin Holker",
+    "POS":"TE",
+    "Team":null,
+    "Bye":null,
+    "ADP":378.0,
+    "Rank":520,
+    "KEPT":false
+  },
+  {
+    "Player":"Cedrick Wilson Jr.",
+    "POS":"WR",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":521,
+    "KEPT":false
+  },
+  {
+    "Player":"Jacob Kibodi",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":380.0,
+    "Rank":522,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyree Jackson",
+    "POS":"TE",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":523,
+    "KEPT":false
+  },
+  {
+    "Player":"Lucky Jackson",
+    "POS":"WR",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":381.0,
+    "Rank":524,
+    "KEPT":false
+  },
+  {
+    "Player":"Zay Jones",
+    "POS":"WR",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":484.0,
+    "Rank":525,
+    "KEPT":false
+  },
+  {
+    "Player":"Michael Carter",
+    "POS":"RB",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":526,
+    "KEPT":false
+  },
+  {
+    "Player":"Scotty Miller",
+    "POS":"WR",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":383.0,
+    "Rank":527,
+    "KEPT":false
+  },
+  {
+    "Player":"Trey Sermon",
+    "POS":"RB",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":528,
+    "KEPT":false
+  },
+  {
+    "Player":"Clyde Edwards-Helaire",
+    "POS":"RB",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":529,
+    "KEPT":false
+  },
+  {
+    "Player":"Raheem Blackshear",
+    "POS":"RB",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":387.0,
+    "Rank":530,
+    "KEPT":false
+  },
+  {
+    "Player":"Ryan Tannehill",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":388.0,
+    "Rank":531,
+    "KEPT":false
+  },
+  {
+    "Player":"Gavin Bartholomew",
+    "POS":"TE",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":389.0,
+    "Rank":532,
+    "KEPT":false
+  },
+  {
+    "Player":"Josh Whyle",
+    "POS":"TE",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":533,
+    "KEPT":false
+  },
+  {
+    "Player":"Kyle Allen",
+    "POS":"QB",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":390.0,
+    "Rank":534,
+    "KEPT":false
+  },
+  {
+    "Player":"Darrell Henderson Jr.",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":391.0,
+    "Rank":535,
+    "KEPT":false
+  },
+  {
+    "Player":"Dorian Thompson-Robinson",
+    "POS":"QB",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":431.0,
+    "Rank":536,
+    "KEPT":false
+  },
+  {
+    "Player":"Derius Davis",
+    "POS":"WR",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":393.0,
+    "Rank":537,
+    "KEPT":false
+  },
+  {
+    "Player":"E.J. Jenkins",
+    "POS":"TE",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":538,
+    "KEPT":false
+  },
+  {
+    "Player":"Kimani Vidal",
+    "POS":"RB",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":539,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Johnson",
+    "POS":"WR",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":449.0,
+    "Rank":540,
+    "KEPT":false
+  },
+  {
+    "Player":"Lenny Krieg",
+    "POS":"K",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":541,
+    "KEPT":false
+  },
+  {
+    "Player":"Riley Leonard",
+    "POS":"QB",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":400.0,
+    "Rank":542,
+    "KEPT":false
+  },
+  {
+    "Player":"Donovan Peoples-Jones",
+    "POS":"WR",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":401.0,
+    "Rank":543,
+    "KEPT":false
+  },
+  {
+    "Player":"Jermaine Jackson",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":402.0,
+    "Rank":544,
+    "KEPT":false
+  },
+  {
+    "Player":"Greg Zuerlein",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":545,
+    "KEPT":false
+  },
+  {
+    "Player":"Ihmir Smith-Marsette",
+    "POS":"WR",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":403.0,
+    "Rank":546,
+    "KEPT":false
+  },
+  {
+    "Player":"Brett Maher",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":404.0,
+    "Rank":547,
+    "KEPT":false
+  },
+  {
+    "Player":"Jaren Hall",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":407.0,
+    "Rank":548,
+    "KEPT":false
+  },
+  {
+    "Player":"Patrick Taylor Jr.",
+    "POS":"RB",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":462.0,
+    "Rank":549,
+    "KEPT":false
+  },
+  {
+    "Player":"Justin Watson",
+    "POS":"WR",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":550,
+    "KEPT":false
+  },
+  {
+    "Player":"Charlie Jones",
+    "POS":"WR",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":410.0,
+    "Rank":551,
+    "KEPT":false
+  },
+  {
+    "Player":"Michael Badgley",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":412.0,
+    "Rank":552,
+    "KEPT":false
+  },
+  {
+    "Player":"Emari Demercado",
+    "POS":"RB",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":553,
+    "KEPT":false
+  },
+  {
+    "Player":"Sione Vaki",
+    "POS":"RB",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":442.0,
+    "Rank":554,
+    "KEPT":false
+  },
+  {
+    "Player":"Isaiah Davis",
+    "POS":"RB",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":555,
+    "KEPT":false
+  },
+  {
+    "Player":"Devin Duvernay",
+    "POS":"WR",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":415.0,
+    "Rank":556,
+    "KEPT":false
+  },
+  {
+    "Player":"Gunner Olszewski",
+    "POS":"WR",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":418.0,
+    "Rank":557,
+    "KEPT":false
+  },
+  {
+    "Player":"Hassan Haskins",
+    "POS":"RB",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":558,
+    "KEPT":false
+  },
+  {
+    "Player":"John Metchie III",
+    "POS":"WR",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":559,
+    "KEPT":false
+  },
+  {
+    "Player":"Cordarrelle Patterson",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":435.0,
+    "Rank":560,
+    "KEPT":false
+  },
+  {
+    "Player":"Nikko Remigio",
+    "POS":"WR",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":420.0,
+    "Rank":561,
+    "KEPT":false
+  },
+  {
+    "Player":"Sincere McCormick",
+    "POS":"RB",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":562,
+    "KEPT":false
+  },
+  {
+    "Player":"Devontez Walker",
+    "POS":"WR",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":421.0,
+    "Rank":563,
+    "KEPT":false
+  },
+  {
+    "Player":"Aidan O'Connell",
+    "POS":"QB",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":564,
+    "KEPT":false
+  },
+  {
+    "Player":"Brayden Narveson",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":424.0,
+    "Rank":565,
+    "KEPT":false
+  },
+  {
+    "Player":"Hunter Luepke",
+    "POS":"RB",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":566,
+    "KEPT":false
+  },
+  {
+    "Player":"Chris Brooks",
+    "POS":"RB",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":567,
+    "KEPT":false
+  },
+  {
+    "Player":"Phillip Dorsett II",
+    "POS":"WR",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":427.0,
+    "Rank":568,
+    "KEPT":false
+  },
+  {
+    "Player":"Brandon Allen",
+    "POS":"QB",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":439.0,
+    "Rank":569,
+    "KEPT":false
+  },
+  {
+    "Player":"Rasheen Ali",
+    "POS":"RB",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":459.0,
+    "Rank":570,
+    "KEPT":false
+  },
+  {
+    "Player":"Chimere Dike",
+    "POS":"WR",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":571,
+    "KEPT":false
+  },
+  {
+    "Player":"Tanner Brown",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":429.0,
+    "Rank":572,
+    "KEPT":false
+  },
+  {
+    "Player":"Kylen Granson",
+    "POS":"TE",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":477.0,
+    "Rank":573,
+    "KEPT":false
+  },
+  {
+    "Player":"Henry Pearson",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":430.0,
+    "Rank":574,
+    "KEPT":false
+  },
+  {
+    "Player":"Charlie Woerner",
+    "POS":"TE",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":432.0,
+    "Rank":575,
+    "KEPT":false
+  },
+  {
+    "Player":"Nathan Peterman",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":433.0,
+    "Rank":576,
+    "KEPT":false
+  },
+  {
+    "Player":"Anthony Brown Jr.",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":434.0,
+    "Rank":577,
+    "KEPT":false
+  },
+  {
+    "Player":"Michael Burton",
+    "POS":"RB",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":578,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalin Conyers",
+    "POS":"TE",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":579,
+    "KEPT":false
+  },
+  {
+    "Player":"Eric Gray",
+    "POS":"RB",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":440.0,
+    "Rank":580,
+    "KEPT":false
+  },
+  {
+    "Player":"David Bell",
+    "POS":"WR",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":581,
+    "KEPT":false
+  },
+  {
+    "Player":"Brady Russell",
+    "POS":"TE",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":441.0,
+    "Rank":582,
+    "KEPT":false
+  },
+  {
+    "Player":"Terrace Marshall Jr.",
+    "POS":"WR",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":443.0,
+    "Rank":583,
+    "KEPT":false
+  },
+  {
+    "Player":"Desmond Ridder",
+    "POS":"QB",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":444.0,
+    "Rank":584,
+    "KEPT":false
+  },
+  {
+    "Player":"Michael Pratt",
+    "POS":"QB",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":445.0,
+    "Rank":585,
+    "KEPT":false
+  },
+  {
+    "Player":"Charlie Kolar",
+    "POS":"TE",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":446.0,
+    "Rank":586,
+    "KEPT":false
+  },
+  {
+    "Player":"Nick Nash",
+    "POS":"WR",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":587,
+    "KEPT":false
+  },
+  {
+    "Player":"Matt Prater",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":447.0,
+    "Rank":588,
+    "KEPT":false
+  },
+  {
+    "Player":"Darrynton Evans",
+    "POS":"RB",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":589,
+    "KEPT":false
+  },
+  {
+    "Player":"DJ Chark Jr.",
+    "POS":"WR",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":450.0,
+    "Rank":590,
+    "KEPT":false
+  },
+  {
+    "Player":"Mitch Van Vooren",
+    "POS":"WR",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":591,
+    "KEPT":false
+  },
+  {
+    "Player":"Keith Kirkwood",
+    "POS":"WR",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":451.0,
+    "Rank":592,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Scott",
+    "POS":"WR",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":452.0,
+    "Rank":593,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Badie",
+    "POS":"RB",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":594,
+    "KEPT":false
+  },
+  {
+    "Player":"SaRodorick Thompson Jr.",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":454.0,
+    "Rank":595,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Goodson",
+    "POS":"RB",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":596,
+    "KEPT":false
+  },
+  {
+    "Player":"Riley Patterson",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":455.0,
+    "Rank":597,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyquan Thornton",
+    "POS":"WR",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":598,
+    "KEPT":false
+  },
+  {
+    "Player":"Davis Allen",
+    "POS":"TE",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":457.0,
+    "Rank":599,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyrion Davis-Price",
+    "POS":"RB",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":600,
+    "KEPT":false
+  },
+  {
+    "Player":"KhaDarel Hodge",
+    "POS":"WR",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":458.0,
+    "Rank":601,
+    "KEPT":false
+  },
+  {
+    "Player":"Austin Seibert",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":460.0,
+    "Rank":602,
+    "KEPT":false
+  },
+  {
+    "Player":"Andy Isabella",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":463.0,
+    "Rank":603,
+    "KEPT":false
+  },
+  {
+    "Player":"D.J. Williams",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":464.0,
+    "Rank":604,
+    "KEPT":false
+  },
+  {
+    "Player":"Matt Ammendola",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":465.0,
+    "Rank":605,
+    "KEPT":false
+  },
+  {
+    "Player":"Ben Sauls",
+    "POS":"K",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":606,
+    "KEPT":false
+  },
+  {
+    "Player":"Jonathon Brooks",
+    "POS":"RB",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":466.0,
+    "Rank":607,
+    "KEPT":false
+  },
+  {
+    "Player":"Nate Adkins",
+    "POS":"TE",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":608,
+    "KEPT":false
+  },
+  {
+    "Player":"Skyy Moore",
+    "POS":"WR",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":467.0,
+    "Rank":609,
+    "KEPT":false
+  },
+  {
+    "Player":"Travis Homer",
+    "POS":"RB",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":469.0,
+    "Rank":610,
+    "KEPT":false
+  },
+  {
+    "Player":"Malachi Corley",
+    "POS":"WR",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":470.0,
+    "Rank":611,
+    "KEPT":false
+  },
+  {
+    "Player":"Charlie Smyth",
+    "POS":"K",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":612,
+    "KEPT":false
+  },
+  {
+    "Player":"Jacob Cowing",
+    "POS":"WR",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":613,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalen Reagor",
+    "POS":"WR",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":474.0,
+    "Rank":614,
+    "KEPT":false
+  },
+  {
+    "Player":"Case Keenum",
+    "POS":"QB",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":475.0,
+    "Rank":615,
+    "KEPT":false
+  },
+  {
+    "Player":"Terrell Jennings",
+    "POS":"RB",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":616,
+    "KEPT":false
+  },
+  {
+    "Player":"Jonathan",
+    "POS":"K",
+    "Team":"Kim",
+    "Bye":null,
+    "ADP":null,
+    "Rank":617,
+    "KEPT":false
+  },
+  {
+    "Player":"Luke Farrell",
+    "POS":"TE",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":478.0,
+    "Rank":618,
+    "KEPT":false
+  },
+  {
+    "Player":"Ja'Lynn Polk",
+    "POS":"WR",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":480.0,
+    "Rank":619,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalen White",
+    "POS":"RB",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":620,
+    "KEPT":false
+  },
+  {
+    "Player":"Miles Boykin",
+    "POS":"WR",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":481.0,
+    "Rank":621,
+    "KEPT":false
+  },
+  {
+    "Player":"Randy Bullock",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":483.0,
+    "Rank":622,
+    "KEPT":false
+  },
+  {
+    "Player":"Josh Johnson",
+    "POS":"QB",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":623,
+    "KEPT":false
+  },
+  {
+    "Player":"Christopher Dunn",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":485.0,
+    "Rank":624,
+    "KEPT":false
+  },
+  {
+    "Player":"Jacoby Brissett",
+    "POS":"QB",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":625,
+    "KEPT":false
+  },
+  {
+    "Player":"Michael Gallup",
+    "POS":"WR",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":494.0,
+    "Rank":626,
+    "KEPT":false
+  },
+  {
+    "Player":"Israel Abanikanda",
+    "POS":"RB",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":486.0,
+    "Rank":627,
+    "KEPT":false
+  },
+  {
+    "Player":"Thomas Fidone II",
+    "POS":"TE",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":628,
+    "KEPT":false
+  },
+  {
+    "Player":"Trent Taylor",
+    "POS":"WR",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":487.0,
+    "Rank":629,
+    "KEPT":false
+  },
+  {
+    "Player":"Laquon Treadwell",
+    "POS":"WR",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":488.0,
+    "Rank":630,
+    "KEPT":false
+  },
+  {
+    "Player":"Albert Okwuegbunam Jr.",
+    "POS":"TE",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":489.0,
+    "Rank":631,
+    "KEPT":false
+  },
+  {
+    "Player":"Jamaal Williams",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":632,
+    "KEPT":false
+  },
+  {
+    "Player":"Kyle McCord",
+    "POS":"QB",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":490.0,
+    "Rank":633,
+    "KEPT":false
+  },
+  {
+    "Player":"Dare Ogunbowale",
+    "POS":"RB",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":634,
+    "KEPT":false
+  },
+  {
+    "Player":"Ian Book",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":491.0,
+    "Rank":635,
+    "KEPT":false
+  },
+  {
+    "Player":"Robbie Ouzts",
+    "POS":"TE",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":492.0,
+    "Rank":636,
+    "KEPT":false
+  },
+  {
+    "Player":"Dante Pettis",
+    "POS":"WR",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":637,
+    "KEPT":false
+  },
+  {
+    "Player":"Trent Sherfield Sr.",
+    "POS":"WR",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":493.0,
+    "Rank":638,
+    "KEPT":false
+  },
+  {
+    "Player":"Ian Thomas",
+    "POS":"TE",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":639,
+    "KEPT":false
+  },
+  {
+    "Player":"Tommy Mellott",
+    "POS":"QB",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":495.0,
+    "Rank":640,
+    "KEPT":false
+  },
+  {
+    "Player":"Matt Corral",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":496.0,
+    "Rank":641,
+    "KEPT":false
+  },
+  {
+    "Player":"Trayveon Williams",
+    "POS":"RB",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":642,
+    "KEPT":false
+  },
+  {
+    "Player":"Trenton Irwin",
+    "POS":"WR",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":497.0,
+    "Rank":643,
+    "KEPT":false
+  },
+  {
+    "Player":"Skylar Thompson",
+    "POS":"QB",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":498.0,
+    "Rank":644,
+    "KEPT":false
+  },
+  {
+    "Player":"Louis Rees-Zammit",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":499.0,
+    "Rank":645,
+    "KEPT":false
+  },
+  {
+    "Player":"Isaiah Hodgins",
+    "POS":"WR",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":646,
+    "KEPT":false
+  },
+  {
+    "Player":"Harrison Bryant",
+    "POS":"TE",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":647,
+    "KEPT":false
+  },
+  {
+    "Player":"Jonathan Ward",
+    "POS":"RB",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":648,
+    "KEPT":false
+  },
+  {
+    "Player":"Ryan",
+    "POS":"K",
+    "Team":"Coe",
+    "Bye":null,
+    "ADP":null,
+    "Rank":649,
+    "KEPT":false
+  },
+  {
+    "Player":"Tim Jones",
+    "POS":"WR",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":650,
+    "KEPT":false
+  },
+  {
+    "Player":"Xavier Hutchinson",
+    "POS":"WR",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":651,
+    "KEPT":false
+  },
+  {
+    "Player":"Xavier Smith",
+    "POS":"WR",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":652,
+    "KEPT":false
+  },
+  {
+    "Player":"Payne Durham",
+    "POS":"TE",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":653,
+    "KEPT":false
+  },
+  {
+    "Player":"Chris Rodriguez Jr.",
+    "POS":"RB",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":654,
+    "KEPT":false
+  },
+  {
+    "Player":"Andre Szmyt",
+    "POS":"K",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":655,
+    "KEPT":false
+  },
+  {
+    "Player":"Malik Knowles",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":656,
+    "KEPT":false
+  },
+  {
+    "Player":"Rakim Jarrett",
+    "POS":"WR",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":657,
+    "KEPT":false
+  },
+  {
+    "Player":"Ryan Miller",
+    "POS":"WR",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":658,
+    "KEPT":false
+  },
+  {
+    "Player":"Caden Prieskorn",
+    "POS":"TE",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":659,
+    "KEPT":false
+  },
+  {
+    "Player":"Ryan Flournoy",
+    "POS":"WR",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":660,
+    "KEPT":false
+  },
+  {
+    "Player":"Jaheim Bell",
+    "POS":"TE",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":661,
+    "KEPT":false
+  },
+  {
+    "Player":"Kendall Milton",
+    "POS":"RB",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":662,
+    "KEPT":false
+  },
+  {
+    "Player":"Winston Wright",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":663,
+    "KEPT":false
+  },
+  {
+    "Player":"Terique Owens",
+    "POS":"WR",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":664,
+    "KEPT":false
+  },
+  {
+    "Player":"Mark McNamee",
+    "POS":"K",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":665,
+    "KEPT":false
+  },
+  {
+    "Player":"Tre Watson",
+    "POS":"TE",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":666,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyrod Taylor",
+    "POS":"QB",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":667,
+    "KEPT":false
+  },
+  {
+    "Player":"Nelson Agholor",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":668,
+    "KEPT":false
+  },
+  {
+    "Player":"DeAndre Carter",
+    "POS":"WR",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":669,
+    "KEPT":false
+  },
+  {
+    "Player":"Taylor Heinicke",
+    "POS":"QB",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":670,
+    "KEPT":false
+  },
+  {
+    "Player":"Chris Moore",
+    "POS":"WR",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":671,
+    "KEPT":false
+  },
+  {
+    "Player":"Eric Saubert",
+    "POS":"TE",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":672,
+    "KEPT":false
+  },
+  {
+    "Player":"Jamal Agnew",
+    "POS":"WR",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":673,
+    "KEPT":false
+  },
+  {
+    "Player":"Johnny Mundt",
+    "POS":"TE",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":674,
+    "KEPT":false
+  },
+  {
+    "Player":"Zach Pascal",
+    "POS":"WR",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":675,
+    "KEPT":false
+  },
+  {
+    "Player":"Pharaoh Brown",
+    "POS":"TE",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":676,
+    "KEPT":false
+  },
+  {
+    "Player":"Robert Tonyan",
+    "POS":"TE",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":677,
+    "KEPT":false
+  },
+  {
+    "Player":"Hayden Hurst",
+    "POS":"TE",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":678,
+    "KEPT":false
+  },
+  {
+    "Player":"John Kelly Jr.",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":679,
+    "KEPT":false
+  },
+  {
+    "Player":"Anthony Miller",
+    "POS":"WR",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":680,
+    "KEPT":false
+  },
+  {
+    "Player":"Durham Smythe",
+    "POS":"TE",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":681,
+    "KEPT":false
+  },
+  {
+    "Player":"Jeff Wilson Jr.",
+    "POS":"RB",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":682,
+    "KEPT":false
+  },
+  {
+    "Player":"Ross Dwelley",
+    "POS":"TE",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":683,
+    "KEPT":false
+  },
+  {
+    "Player":"Tim Boyle",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":684,
+    "KEPT":false
+  },
+  {
+    "Player":"Tanner Hudson",
+    "POS":"TE",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":685,
+    "KEPT":false
+  },
+  {
+    "Player":"Gus Edwards",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":686,
+    "KEPT":false
+  },
+  {
+    "Player":"Alec Ingold",
+    "POS":"RB",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":687,
+    "KEPT":false
+  },
+  {
+    "Player":"Kelvin Harmon",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":688,
+    "KEPT":false
+  },
+  {
+    "Player":"Irv Smith Jr.",
+    "POS":"TE",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":689,
+    "KEPT":false
+  },
+  {
+    "Player":"Jakob Johnson",
+    "POS":"RB",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":690,
+    "KEPT":false
+  },
+  {
+    "Player":"Malik Taylor",
+    "POS":"WR",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":691,
+    "KEPT":false
+  },
+  {
+    "Player":"Steven Sims Jr.",
+    "POS":"WR",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":692,
+    "KEPT":false
+  },
+  {
+    "Player":"Alex Bachman",
+    "POS":"WR",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":693,
+    "KEPT":false
+  },
+  {
+    "Player":"Tom Kennedy",
+    "POS":"WR",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":694,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Huntley",
+    "POS":"QB",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":695,
+    "KEPT":false
+  },
+  {
+    "Player":"James Proche II",
+    "POS":"WR",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":696,
+    "KEPT":false
+  },
+  {
+    "Player":"Giovanni Ricci",
+    "POS":"TE",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":697,
+    "KEPT":false
+  },
+  {
+    "Player":"Scotty Washington",
+    "POS":"WR",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":698,
+    "KEPT":false
+  },
+  {
+    "Player":"Sean McKeon",
+    "POS":"TE",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":699,
+    "KEPT":false
+  },
+  {
+    "Player":"ShunDerrick Powell",
+    "POS":"RB",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":700,
+    "KEPT":false
+  },
+  {
+    "Player":"Raheim Sanders",
+    "POS":"RB",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":701,
+    "KEPT":false
+  },
+  {
+    "Player":"Nick Kallerup",
+    "POS":"TE",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":702,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyrone Broden",
+    "POS":"WR",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":703,
+    "KEPT":false
+  },
+  {
+    "Player":"Cody White",
+    "POS":"WR",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":704,
+    "KEPT":false
+  },
+  {
+    "Player":"Trishton Jackson",
+    "POS":"WR",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":705,
+    "KEPT":false
+  },
+  {
+    "Player":"K.J. Osborn",
+    "POS":"WR",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":706,
+    "KEPT":false
+  },
+  {
+    "Player":"Chase Claypool",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":707,
+    "KEPT":false
+  },
+  {
+    "Player":"Corey Kiner",
+    "POS":"RB",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":708,
+    "KEPT":false
+  },
+  {
+    "Player":"DeeJay Dallas",
+    "POS":"RB",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":709,
+    "KEPT":false
+  },
+  {
+    "Player":"Moochie Dixon",
+    "POS":"WR",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":710,
+    "KEPT":false
+  },
+  {
+    "Player":"Tarik Black",
+    "POS":"WR",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":711,
+    "KEPT":false
+  },
+  {
+    "Player":"Kenny Yeboah",
+    "POS":"TE",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":712,
+    "KEPT":false
+  },
+  {
+    "Player":"Avery Williams",
+    "POS":"RB",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":713,
+    "KEPT":false
+  },
+  {
+    "Player":"Dez Fitzpatrick",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":714,
+    "KEPT":false
+  },
+  {
+    "Player":"Davis Mills",
+    "POS":"QB",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":715,
+    "KEPT":false
+  },
+  {
+    "Player":"Sam Ehlinger",
+    "POS":"QB",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":716,
+    "KEPT":false
+  },
+  {
+    "Player":"Ben Skowronek",
+    "POS":"WR",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":717,
+    "KEPT":false
+  },
+  {
+    "Player":"Zach Davidson",
+    "POS":"TE",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":718,
+    "KEPT":false
+  },
+  {
+    "Player":"Gary Brightwell",
+    "POS":"RB",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":719,
+    "KEPT":false
+  },
+  {
+    "Player":"Dee Eskridge",
+    "POS":"WR",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":720,
+    "KEPT":false
+  },
+  {
+    "Player":"Kyle Trask",
+    "POS":"QB",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":721,
+    "KEPT":false
+  },
+  {
+    "Player":"Austin Trammell",
+    "POS":"WR",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":722,
+    "KEPT":false
+  },
+  {
+    "Player":"Jack Stoll",
+    "POS":"TE",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":723,
+    "KEPT":false
+  },
+  {
+    "Player":"Jaret Patterson",
+    "POS":"RB",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":724,
+    "KEPT":false
+  },
+  {
+    "Player":"Shane Zylstra",
+    "POS":"TE",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":725,
+    "KEPT":false
+  },
+  {
+    "Player":"John FitzPatrick",
+    "POS":"TE",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":726,
+    "KEPT":false
+  },
+  {
+    "Player":"Michael Woods",
+    "POS":"WR",
+    "Team":"II",
+    "Bye":null,
+    "ADP":null,
+    "Rank":727,
+    "KEPT":false
+  },
+  {
+    "Player":"Treylon Burks",
+    "POS":"WR",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":728,
+    "KEPT":false
+  },
+  {
+    "Player":"Drew Ogletree",
+    "POS":"TE",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":729,
+    "KEPT":false
+  },
+  {
+    "Player":"Nick Muse",
+    "POS":"TE",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":730,
+    "KEPT":false
+  },
+  {
+    "Player":"Pierre Strong Jr.",
+    "POS":"RB",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":731,
+    "KEPT":false
+  },
+  {
+    "Player":"Bailey Zappe",
+    "POS":"QB",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":732,
+    "KEPT":false
+  },
+  {
+    "Player":"Irvin Charles",
+    "POS":"WR",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":733,
+    "KEPT":false
+  },
+  {
+    "Player":"Zonovan Knight",
+    "POS":"RB",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":734,
+    "KEPT":false
+  },
+  {
+    "Player":"Britain Covey",
+    "POS":"WR",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":735,
+    "KEPT":false
+  },
+  {
+    "Player":"Bo Melton",
+    "POS":"WR",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":736,
+    "KEPT":false
+  },
+  {
+    "Player":"Dareke Young",
+    "POS":"WR",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":737,
+    "KEPT":false
+  },
+  {
+    "Player":"Justyn Ross",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":738,
+    "KEPT":false
+  },
+  {
+    "Player":"Kendric Pryor",
+    "POS":"WR",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":739,
+    "KEPT":false
+  },
+  {
+    "Player":"Kaden Davis",
+    "POS":"WR",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":740,
+    "KEPT":false
+  },
+  {
+    "Player":"Brandon Johnson",
+    "POS":"WR",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":741,
+    "KEPT":false
+  },
+  {
+    "Player":"Seth Green",
+    "POS":"TE",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":742,
+    "KEPT":false
+  },
+  {
+    "Player":"Kevin Austin Jr.",
+    "POS":"WR",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":743,
+    "KEPT":false
+  },
+  {
+    "Player":"Braylon Sanders",
+    "POS":"WR",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":744,
+    "KEPT":false
+  },
+  {
+    "Player":"Lucas Krull",
+    "POS":"TE",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":745,
+    "KEPT":false
+  },
+  {
+    "Player":"Jashaun Corbin",
+    "POS":"RB",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":746,
+    "KEPT":false
+  },
+  {
+    "Player":"Ronnie Rivers",
+    "POS":"RB",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":747,
+    "KEPT":false
+  },
+  {
+    "Player":"Stone Smartt",
+    "POS":"TE",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":748,
+    "KEPT":false
+  },
+  {
+    "Player":"Tucker Fisk",
+    "POS":"TE",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":749,
+    "KEPT":false
+  },
+  {
+    "Player":"Gee Scott Jr.",
+    "POS":"TE",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":750,
+    "KEPT":false
+  },
+  {
+    "Player":"Justin Shorter",
+    "POS":"WR",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":751,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalen Brooks",
+    "POS":"WR",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":752,
+    "KEPT":false
+  },
+  {
+    "Player":"Beaux Collins",
+    "POS":"WR",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":753,
+    "KEPT":false
+  },
+  {
+    "Player":"Marcus Yarns",
+    "POS":"RB",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":754,
+    "KEPT":false
+  },
+  {
+    "Player":"Brady Cook",
+    "POS":"QB",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":755,
+    "KEPT":false
+  },
+  {
+    "Player":"Evan Hull",
+    "POS":"RB",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":756,
+    "KEPT":false
+  },
+  {
+    "Player":"Will Mallory",
+    "POS":"TE",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":757,
+    "KEPT":false
+  },
+  {
+    "Player":"Zach Evans",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":758,
+    "KEPT":false
+  },
+  {
+    "Player":"Dresser Winn",
+    "POS":"QB",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":759,
+    "KEPT":false
+  },
+  {
+    "Player":"Jake Haener",
+    "POS":"QB",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":760,
+    "KEPT":false
+  },
+  {
+    "Player":"Ronnie Bell",
+    "POS":"WR",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":761,
+    "KEPT":false
+  },
+  {
+    "Player":"Brayden Willis",
+    "POS":"TE",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":762,
+    "KEPT":false
+  },
+  {
+    "Player":"Malik Heath",
+    "POS":"WR",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":763,
+    "KEPT":false
+  },
+  {
+    "Player":"Zavier Scott",
+    "POS":"WR",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":764,
+    "KEPT":false
+  },
+  {
+    "Player":"Xavier Gipson",
+    "POS":"WR",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":765,
+    "KEPT":false
+  },
+  {
+    "Player":"Ben VanSumeren",
+    "POS":"LB1",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":766,
+    "KEPT":false
+  },
+  {
+    "Player":"Carlos Washington Jr.",
+    "POS":"RB",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":767,
+    "KEPT":false
+  },
+  {
+    "Player":"Jordan Mims",
+    "POS":"RB",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":768,
+    "KEPT":false
+  },
+  {
+    "Player":"Shedrick Jackson",
+    "POS":"WR",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":769,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalen Cropper",
+    "POS":"WR",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":770,
+    "KEPT":false
+  },
+  {
+    "Player":"JJ Galbreath",
+    "POS":"TE",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":772,
+    "KEPT":false
+  },
+  {
+    "Player":"Chase Cota",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":773,
+    "KEPT":false
+  },
+  {
+    "Player":"Isaiah Neyor",
+    "POS":"WR",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":774,
+    "KEPT":false
+  },
+  {
+    "Player":"DJ Uiagalelei",
+    "POS":"QB",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":775,
+    "KEPT":false
+  },
+  {
+    "Player":"Blake Whiteheart",
+    "POS":"TE",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":776,
+    "KEPT":false
+  },
+  {
+    "Player":"Thayer Thomas",
+    "POS":"WR",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":777,
+    "KEPT":false
+  },
+  {
+    "Player":"Johnny Lumpkin",
+    "POS":"TE",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":778,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyrell Shavers",
+    "POS":"WR",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":779,
+    "KEPT":false
+  },
+  {
+    "Player":"Brock Lampe",
+    "POS":"RB",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":780,
+    "KEPT":false
+  },
+  {
+    "Player":"Jase McClellan",
+    "POS":"RB",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":781,
+    "KEPT":false
+  },
+  {
+    "Player":"Casey Washington",
+    "POS":"WR",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":782,
+    "KEPT":false
+  },
+  {
+    "Player":"Devin Leary",
+    "POS":"QB",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":783,
+    "KEPT":false
+  },
+  {
+    "Player":"Erick All Jr.",
+    "POS":"TE",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":784,
+    "KEPT":false
+  },
+  {
+    "Player":"Tanner McLachlan",
+    "POS":"TE",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":785,
+    "KEPT":false
+  },
+  {
+    "Player":"Jawhar Jordan",
+    "POS":"RB",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":786,
+    "KEPT":false
+  },
+  {
+    "Player":"Anthony Gould",
+    "POS":"WR",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":787,
+    "KEPT":false
+  },
+  {
+    "Player":"Keilan Robinson",
+    "POS":"RB",
+    "Team":"PHI",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":788,
+    "KEPT":false
+  },
+  {
+    "Player":"Jared Wiley",
+    "POS":"TE",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":789,
+    "KEPT":false
+  },
+  {
+    "Player":"Dylan Laube",
+    "POS":"RB",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":790,
+    "KEPT":false
+  },
+  {
+    "Player":"Tahj Washington",
+    "POS":"WR",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":791,
+    "KEPT":false
+  },
+  {
+    "Player":"Javon Baker",
+    "POS":"WR",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":792,
+    "KEPT":false
+  },
+  {
+    "Player":"Bub Means",
+    "POS":"WR",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":793,
+    "KEPT":false
+  },
+  {
+    "Player":"Dante Miller",
+    "POS":"RB",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":794,
+    "KEPT":false
+  },
+  {
+    "Player":"Tip Reiman",
+    "POS":"TE",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":795,
+    "KEPT":false
+  },
+  {
+    "Player":"Devin Culp",
+    "POS":"TE",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":796,
+    "KEPT":false
+  },
+  {
+    "Player":"Emani Bailey",
+    "POS":"RB",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":797,
+    "KEPT":false
+  },
+  {
+    "Player":"Austin Reed",
+    "POS":"QB",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":798,
+    "KEPT":false
+  },
+  {
+    "Player":"Cam Grandy",
+    "POS":"TE",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":799,
+    "KEPT":false
+  },
+  {
+    "Player":"Blake Watson",
+    "POS":"RB",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":800,
+    "KEPT":false
+  },
+  {
+    "Player":"Kedon Slovis",
+    "POS":"QB",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":801,
+    "KEPT":false
+  },
+  {
+    "Player":"Xavier Weaver",
+    "POS":"WR",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":802,
+    "KEPT":false
+  },
+  {
+    "Player":"David Martin-Robinson",
+    "POS":"TE",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":803,
+    "KEPT":false
+  },
+  {
+    "Player":"Bryce Oliver",
+    "POS":"WR",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":804,
+    "KEPT":false
+  },
+  {
+    "Player":"Jabari Small",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":805,
+    "KEPT":false
+  },
+  {
+    "Player":"John Rhys Plumlee",
+    "POS":"QB",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":806,
+    "KEPT":false
+  },
+  {
+    "Player":"Tanner Mordecai",
+    "POS":"QB",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":807,
+    "KEPT":false
+  },
+  {
+    "Player":"Mason Pline",
+    "POS":"TE",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":808,
+    "KEPT":false
+  },
+  {
+    "Player":"Cody Schrader",
+    "POS":"RB",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":809,
+    "KEPT":false
+  },
+  {
+    "Player":"Kameron Johnson",
+    "POS":"WR",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":810,
+    "KEPT":false
+  },
+  {
+    "Player":"Sam Hartman",
+    "POS":"QB",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":811,
+    "KEPT":false
+  },
+  {
+    "Player":"Colson Yankoff",
+    "POS":"TE",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":812,
+    "KEPT":false
+  },
+  {
+    "Player":"Geor'Quarius Spivey",
+    "POS":"TE",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":813,
+    "KEPT":false
+  },
+  {
+    "Player":"Alex Hale",
+    "POS":"K",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":814,
+    "KEPT":false
+  },
+  {
+    "Player":"Jahmal Banks",
+    "POS":"WR",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":815,
+    "KEPT":false
+  },
+  {
+    "Player":"Marcus Major Jr.",
+    "POS":"RB",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":816,
+    "KEPT":false
+  },
+  {
+    "Player":"Kayron Lynch-Adams",
+    "POS":"RB",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":817,
+    "KEPT":false
+  },
+  {
+    "Player":"Jahdae Walker",
+    "POS":"WR",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":818,
+    "KEPT":false
+  },
+  {
+    "Player":"Luke Floriea",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":819,
+    "KEPT":false
+  },
+  {
+    "Player":"Ja'seem Reed",
+    "POS":"WR",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":820,
+    "KEPT":false
+  },
+  {
+    "Player":"Rivaldo Fairweather",
+    "POS":"TE",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":821,
+    "KEPT":false
+  },
+  {
+    "Player":"Traeshon Holden",
+    "POS":"WR",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":822,
+    "KEPT":false
+  },
+  {
+    "Player":"Courtney Jackson",
+    "POS":"WR",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":823,
+    "KEPT":false
+  },
+  {
+    "Player":"Drake Dabney",
+    "POS":"TE",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":824,
+    "KEPT":false
+  },
+  {
+    "Player":"Graham Mertz",
+    "POS":"QB",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":825,
+    "KEPT":false
+  },
+  {
+    "Player":"Maddux Trujillo",
+    "POS":"K",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":826,
+    "KEPT":false
+  },
+  {
+    "Player":"LeQuint Allen Jr.",
+    "POS":"RB",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":827,
+    "KEPT":false
+  },
+  {
+    "Player":"Patrick Herbert",
+    "POS":"TE",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":828,
+    "KEPT":false
+  },
+  {
+    "Player":"Ja'Quinden Jackson",
+    "POS":"RB",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":829,
+    "KEPT":false
+  },
+  {
+    "Player":"Elijhah Badger",
+    "POS":"WR",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":830,
+    "KEPT":false
+  },
+  {
+    "Player":"Jake Briningstool",
+    "POS":"TE",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":831,
+    "KEPT":false
+  },
+  {
+    "Player":"Elijah Young",
+    "POS":"RB",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":832,
+    "KEPT":false
+  },
+  {
+    "Player":"Cam Miller",
+    "POS":"QB",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":833,
+    "KEPT":false
+  },
+  {
+    "Player":"Silas Bolden",
+    "POS":"WR",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":834,
+    "KEPT":false
+  },
+  {
+    "Player":"Max Brosmer",
+    "POS":"QB",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":835,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Boyd",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":836,
+    "KEPT":false
+  },
+  {
+    "Player":"Gerald Everett",
+    "POS":"TE",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":837,
+    "KEPT":false
+  },
+  {
+    "Player":"Mike White",
+    "POS":"QB",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":838,
+    "KEPT":false
+  },
+  {
+    "Player":"Russell Gage Jr.",
+    "POS":"WR",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":839,
+    "KEPT":false
+  },
+  {
+    "Player":"John Wolford",
+    "POS":"QB",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":840,
+    "KEPT":false
+  },
+  {
+    "Player":"Will Grier",
+    "POS":"QB",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":841,
+    "KEPT":false
+  },
+  {
+    "Player":"Andrew Beck",
+    "POS":"TE",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":842,
+    "KEPT":false
+  },
+  {
+    "Player":"Ashton Dulin",
+    "POS":"WR",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":843,
+    "KEPT":false
+  },
+  {
+    "Player":"Brett Rypien",
+    "POS":"QB",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":844,
+    "KEPT":false
+  },
+  {
+    "Player":"David Sills",
+    "POS":"WR",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":845,
+    "KEPT":false
+  },
+  {
+    "Player":"Demetric Felton Jr.",
+    "POS":"RB",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":846,
+    "KEPT":false
+  },
+  {
+    "Player":"Simi Fehoko",
+    "POS":"WR",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":847,
+    "KEPT":false
+  },
+  {
+    "Player":"Seth Williams",
+    "POS":"WR",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":848,
+    "KEPT":false
+  },
+  {
+    "Player":"Hunter Long",
+    "POS":"TE",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":849,
+    "KEPT":false
+  },
+  {
+    "Player":"Kene Nwangwu",
+    "POS":"RB",
+    "Team":"NYJ",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":850,
+    "KEPT":false
+  },
+  {
+    "Player":"Tre' McKitty",
+    "POS":"TE",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":851,
+    "KEPT":false
+  },
+  {
+    "Player":"Quintin Morris",
+    "POS":"TE",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":852,
+    "KEPT":false
+  },
+  {
+    "Player":"Feleipe Franks",
+    "POS":"QB",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":853,
+    "KEPT":false
+  },
+  {
+    "Player":"Michael Bandy",
+    "POS":"WR",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":854,
+    "KEPT":false
+  },
+  {
+    "Player":"Michael Jacobson",
+    "POS":"TE",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":855,
+    "KEPT":false
+  },
+  {
+    "Player":"Velus Jones Jr.",
+    "POS":"WR",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":856,
+    "KEPT":false
+  },
+  {
+    "Player":"Jake Tonges",
+    "POS":"TE",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":857,
+    "KEPT":false
+  },
+  {
+    "Player":"Greg Dulcich",
+    "POS":"TE",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":858,
+    "KEPT":false
+  },
+  {
+    "Player":"Montrell Washington",
+    "POS":"WR",
+    "Team":"NYG",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":859,
+    "KEPT":false
+  },
+  {
+    "Player":"Samori Toure",
+    "POS":"WR",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":860,
+    "KEPT":false
+  },
+  {
+    "Player":"Teagan Quitoriano",
+    "POS":"TE",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":861,
+    "KEPT":false
+  },
+  {
+    "Player":"Jelani Woods",
+    "POS":"TE",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":862,
+    "KEPT":false
+  },
+  {
+    "Player":"Erik Ezukanma",
+    "POS":"WR",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":863,
+    "KEPT":false
+  },
+  {
+    "Player":"Chris Oladokun",
+    "POS":"QB",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":864,
+    "KEPT":false
+  },
+  {
+    "Player":"Ko Kieft",
+    "POS":"TE",
+    "Team":"TB",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":865,
+    "KEPT":false
+  },
+  {
+    "Player":"Zaire Mitchell-Paden",
+    "POS":"TE",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":866,
+    "KEPT":false
+  },
+  {
+    "Player":"Malik Davis",
+    "POS":"RB",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":867,
+    "KEPT":false
+  },
+  {
+    "Player":"Jalen Virgil",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":868,
+    "KEPT":false
+  },
+  {
+    "Player":"Tanner Conner",
+    "POS":"TE",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":869,
+    "KEPT":false
+  },
+  {
+    "Player":"Tay Martin",
+    "POS":"WR",
+    "Team":"WAS",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":870,
+    "KEPT":false
+  },
+  {
+    "Player":"Jha'Quan Jackson",
+    "POS":"WR",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":871,
+    "KEPT":false
+  },
+  {
+    "Player":"Cornelius Johnson",
+    "POS":"WR",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":872,
+    "KEPT":false
+  },
+  {
+    "Player":"Brenden Rice",
+    "POS":"WR",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":873,
+    "KEPT":false
+  },
+  {
+    "Player":"Roderick Daniels Jr.",
+    "POS":"WR",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":874,
+    "KEPT":false
+  },
+  {
+    "Player":"Dayton Wade",
+    "POS":"WR",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":875,
+    "KEPT":false
+  },
+  {
+    "Player":"Messiah Swinson",
+    "POS":"TE",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":876,
+    "KEPT":false
+  },
+  {
+    "Player":"McCallan Castles",
+    "POS":"TE",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":877,
+    "KEPT":false
+  },
+  {
+    "Player":"Jack Westover",
+    "POS":"TE",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":878,
+    "KEPT":false
+  },
+  {
+    "Player":"Julian Hicks",
+    "POS":"WR",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":879,
+    "KEPT":false
+  },
+  {
+    "Player":"Baylor Cupp",
+    "POS":"TE",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":880,
+    "KEPT":false
+  },
+  {
+    "Player":"JaQuae Jackson",
+    "POS":"WR",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":881,
+    "KEPT":false
+  },
+  {
+    "Player":"Xavier Johnson",
+    "POS":"WR",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":882,
+    "KEPT":false
+  },
+  {
+    "Player":"Jack Plummer",
+    "POS":"QB",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":883,
+    "KEPT":false
+  },
+  {
+    "Player":"Ian Wheeler",
+    "POS":"RB",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":884,
+    "KEPT":false
+  },
+  {
+    "Player":"Cole Burgess",
+    "POS":"WR",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":885,
+    "KEPT":false
+  },
+  {
+    "Player":"Brevyn Spann-Ford",
+    "POS":"TE",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":886,
+    "KEPT":false
+  },
+  {
+    "Player":"Thomas Yassmin",
+    "POS":"TE",
+    "Team":"LAC",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":887,
+    "KEPT":false
+  },
+  {
+    "Player":"Isaiah Williams",
+    "POS":"WR",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":888,
+    "KEPT":false
+  },
+  {
+    "Player":"Jason Bean",
+    "POS":"QB",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":889,
+    "KEPT":false
+  },
+  {
+    "Player":"Joshua Cephus",
+    "POS":"WR",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":890,
+    "KEPT":false
+  },
+  {
+    "Player":"Carter Bradley",
+    "POS":"QB",
+    "Team":"SF",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":891,
+    "KEPT":false
+  },
+  {
+    "Player":"Jeshaun Jones",
+    "POS":"WR",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":892,
+    "KEPT":false
+  },
+  {
+    "Player":"Mason Tipton",
+    "POS":"WR",
+    "Team":"NO",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":893,
+    "KEPT":false
+  },
+  {
+    "Player":"John Jiles",
+    "POS":"WR",
+    "Team":"NE",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":894,
+    "KEPT":false
+  },
+  {
+    "Player":"Michael Wiley",
+    "POS":"RB",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":895,
+    "KEPT":false
+  },
+  {
+    "Player":"British Brooks",
+    "POS":"RB",
+    "Team":"HOU",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":896,
+    "KEPT":false
+  },
+  {
+    "Player":"Jaelen Gill",
+    "POS":"WR",
+    "Team":null,
+    "Bye":null,
+    "ADP":null,
+    "Rank":897,
+    "KEPT":false
+  },
+  {
+    "Player":"Kevin Foelsch",
+    "POS":"TE",
+    "Team":"PIT",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":898,
+    "KEPT":false
+  },
+  {
+    "Player":"Joshua Simon",
+    "POS":"TE",
+    "Team":"ATL",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":899,
+    "KEPT":false
+  },
+  {
+    "Player":"Xavier Guillory",
+    "POS":"WR",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":900,
+    "KEPT":false
+  },
+  {
+    "Player":"Lucas Scott",
+    "POS":"RB",
+    "Team":"BAL",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":901,
+    "KEPT":false
+  },
+  {
+    "Player":"Kelly Akharaiyi",
+    "POS":"WR",
+    "Team":"ARI",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":902,
+    "KEPT":false
+  },
+  {
+    "Player":"Jackson Hawes",
+    "POS":"TE",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":903,
+    "KEPT":false
+  },
+  {
+    "Player":"Keleki Latu",
+    "POS":"TE",
+    "Team":"BUF",
+    "Bye":7.0,
+    "ADP":null,
+    "Rank":904,
+    "KEPT":false
+  },
+  {
+    "Player":"Bryce Pierre",
+    "POS":"TE",
+    "Team":"CAR",
+    "Bye":14.0,
+    "ADP":null,
+    "Rank":905,
+    "KEPT":false
+  },
+  {
+    "Player":"Deion Hankins",
+    "POS":"RB",
+    "Team":"CHI",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":906,
+    "KEPT":false
+  },
+  {
+    "Player":"Quali Conley",
+    "POS":"RB",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":907,
+    "KEPT":false
+  },
+  {
+    "Player":"Jamoi Mayes",
+    "POS":"WR",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":908,
+    "KEPT":false
+  },
+  {
+    "Player":"Rashod Owens",
+    "POS":"WR",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":909,
+    "KEPT":false
+  },
+  {
+    "Player":"Payton Thorne",
+    "POS":"QB",
+    "Team":"CIN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":910,
+    "KEPT":false
+  },
+  {
+    "Player":"Gage Larvadain",
+    "POS":"WR",
+    "Team":"CLE",
+    "Bye":9.0,
+    "ADP":null,
+    "Rank":911,
+    "KEPT":false
+  },
+  {
+    "Player":"Josh Kelly",
+    "POS":"WR",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":912,
+    "KEPT":false
+  },
+  {
+    "Player":"Tyler Neville",
+    "POS":"TE",
+    "Team":"DAL",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":913,
+    "KEPT":false
+  },
+  {
+    "Player":"Caleb Lohner",
+    "POS":"TE",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":914,
+    "KEPT":false
+  },
+  {
+    "Player":"Jerjuan Newton",
+    "POS":"WR",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":915,
+    "KEPT":false
+  },
+  {
+    "Player":"Kyrese Rowan",
+    "POS":"WR",
+    "Team":"DEN",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":916,
+    "KEPT":false
+  },
+  {
+    "Player":"Zach Horton",
+    "POS":"TE",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":917,
+    "KEPT":false
+  },
+  {
+    "Player":"Jakobie Keeney-James",
+    "POS":"WR",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":918,
+    "KEPT":false
+  },
+  {
+    "Player":"Jackson Meeks",
+    "POS":"WR",
+    "Team":"DET",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":919,
+    "KEPT":false
+  },
+  {
+    "Player":"Anthony Tyus III",
+    "POS":"RB",
+    "Team":"SEA",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":920,
+    "KEPT":false
+  },
+  {
+    "Player":"Taylor Elgersma",
+    "POS":"QB",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":921,
+    "KEPT":false
+  },
+  {
+    "Player":"Amar Johnson",
+    "POS":"RB",
+    "Team":"GB",
+    "Bye":5.0,
+    "ADP":null,
+    "Rank":922,
+    "KEPT":false
+  },
+  {
+    "Player":"TJ Sheffield",
+    "POS":"WR",
+    "Team":"TEN",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":923,
+    "KEPT":false
+  },
+  {
+    "Player":"Ajou Ajou",
+    "POS":"WR",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":924,
+    "KEPT":false
+  },
+  {
+    "Player":"Ulysses Bentley IV",
+    "POS":"RB",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":925,
+    "KEPT":false
+  },
+  {
+    "Player":"Coleman Owen",
+    "POS":"WR",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":926,
+    "KEPT":false
+  },
+  {
+    "Player":"Landon Parker",
+    "POS":"WR",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":927,
+    "KEPT":false
+  },
+  {
+    "Player":"Blayne Taylor",
+    "POS":"WR",
+    "Team":"IND",
+    "Bye":11.0,
+    "ADP":null,
+    "Rank":928,
+    "KEPT":false
+  },
+  {
+    "Player":"Chandler Brayboy",
+    "POS":"WR",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":929,
+    "KEPT":false
+  },
+  {
+    "Player":"Cam Camper",
+    "POS":"WR",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":930,
+    "KEPT":false
+  },
+  {
+    "Player":"Seth Henigan",
+    "POS":"QB",
+    "Team":"JAC",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":931,
+    "KEPT":false
+  },
+  {
+    "Player":"Jimmy Holiday",
+    "POS":"WR",
+    "Team":"KC",
+    "Bye":10.0,
+    "ADP":null,
+    "Rank":932,
+    "KEPT":false
+  },
+  {
+    "Player":"Tru Edwards",
+    "POS":"WR",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":933,
+    "KEPT":false
+  },
+  {
+    "Player":"Brennan Presley",
+    "POS":"WR",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":934,
+    "KEPT":false
+  },
+  {
+    "Player":"Anthony Torres",
+    "POS":"TE",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":935,
+    "KEPT":false
+  },
+  {
+    "Player":"Mario Williams",
+    "POS":"WR",
+    "Team":"LAR",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":936,
+    "KEPT":false
+  },
+  {
+    "Player":"Ketron Jackson Jr.",
+    "POS":"WR",
+    "Team":"LV",
+    "Bye":8.0,
+    "ADP":null,
+    "Rank":937,
+    "KEPT":false
+  },
+  {
+    "Player":"Andrew Armstrong",
+    "POS":"WR",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":938,
+    "KEPT":false
+  },
+  {
+    "Player":"AJ Henning",
+    "POS":"WR",
+    "Team":"MIA",
+    "Bye":12.0,
+    "ADP":null,
+    "Rank":939,
+    "KEPT":false
+  },
+  {
+    "Player":"Dontae Fleming",
+    "POS":"WR",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":940,
+    "KEPT":false
+  },
+  {
+    "Player":"Bryson Nesbit",
+    "POS":"TE",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":941,
+    "KEPT":false
+  },
+  {
+    "Player":"Myles Price",
+    "POS":"WR",
+    "Team":"MIN",
+    "Bye":6.0,
+    "ADP":null,
+    "Rank":942,
+    "KEPT":false
+  }
+]
